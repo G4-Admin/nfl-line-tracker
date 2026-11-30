@@ -749,6 +749,16 @@
   "recorded_at": "2026-11-23T17:57:32+00:00",
   "week": 11
  },
+ "5ea0e3ea5944b0ad5169f21c0787b331": {
+  "away_score": 23,
+  "away_team": "New York Jets",
+  "closing_consensus": 6.0,
+  "home_margin": -11,
+  "home_score": 12,
+  "home_team": "Miami Dolphins",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
+ },
  "6079a5cbabf99b265a17edfc92a1da60": {
   "away_score": 21,
   "away_team": "Seattle Seahawks",
@@ -758,6 +768,16 @@
   "home_team": "Las Vegas Raiders",
   "recorded_at": "2026-11-16T15:36:48+00:00",
   "week": 10
+ },
+ "60d0c074801985c1062795362a24200e": {
+  "away_score": 23,
+  "away_team": "Baltimore Ravens",
+  "closing_consensus": -6.5,
+  "home_margin": 3,
+  "home_score": 26,
+  "home_team": "Houston Texans",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
  },
  "60e1d27b083a335b722c2c852ea85612": {
   "away_score": 10,
@@ -808,6 +828,26 @@
   "home_team": "San Francisco 49ers",
   "recorded_at": "2026-09-21T17:00:02+00:00",
   "week": 2
+ },
+ "69a1dbe9de3d3212c3a7a55be5d204ab": {
+  "away_score": 27,
+  "away_team": "Washington Commanders",
+  "closing_consensus": 6.5,
+  "home_margin": -10,
+  "home_score": 17,
+  "home_team": "Arizona Cardinals",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
+ },
+ "6a05021bdb6bab24b9bb381ffff10f0c": {
+  "away_score": 14,
+  "away_team": "Atlanta Falcons",
+  "closing_consensus": -6.5,
+  "home_margin": 14,
+  "home_score": 28,
+  "home_team": "Minnesota Vikings",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
  },
  "6b024bad1abb54f597225e4ab9b39d89": {
   "away_score": 17,
@@ -908,6 +948,16 @@
   "home_team": "Houston Texans",
   "recorded_at": "2026-09-14T16:56:35+00:00",
   "week": 1
+ },
+ "81a8fee5b649a3ad5ad59e9528f2f376": {
+  "away_score": 20,
+  "away_team": "Tennessee Titans",
+  "closing_consensus": -13.5,
+  "home_margin": 17,
+  "home_score": 37,
+  "home_team": "Jacksonville Jaguars",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
  },
  "82fd5a159fa130e67abab93a9537f70b": {
   "away_score": 13,
@@ -1329,6 +1379,16 @@
   "recorded_at": "2026-09-14T16:56:35+00:00",
   "week": 1
  },
+ "c64ceba13ede564e8658693e3171e7f9": {
+  "away_score": 35,
+  "away_team": "New England Patriots",
+  "closing_consensus": 3.0,
+  "home_margin": -25,
+  "home_score": 10,
+  "home_team": "Los Angeles Chargers",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
+ },
  "c75744790b7acf6260c78ba5e739c0e5": {
   "away_score": 33,
   "away_team": "Jacksonville Jaguars",
@@ -1418,6 +1478,16 @@
   "home_team": "Cleveland Browns",
   "recorded_at": "2026-10-02T16:36:52+00:00",
   "week": 4
+ },
+ "d68dced0b26726890b9c79bd19a5ffe5": {
+  "away_score": 17,
+  "away_team": "Seattle Seahawks",
+  "closing_consensus": 1.5,
+  "home_margin": 3,
+  "home_score": 20,
+  "home_team": "San Francisco 49ers",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
  },
  "daf55e2df5341c007fee5a0fc5bbc2d4": {
   "away_score": 34,
@@ -1529,6 +1599,26 @@
   "recorded_at": "2026-10-26T12:52:48+00:00",
   "week": 7
  },
+ "e9da808e36e1b7475698a57465ad4519": {
+  "away_score": 34,
+  "away_team": "New York Giants",
+  "closing_consensus": 4.5,
+  "home_margin": -4,
+  "home_score": 30,
+  "home_team": "Indianapolis Colts",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
+ },
+ "eaa993c3d62d6b5aeb6142cdd7862fd5": {
+  "away_score": 16,
+  "away_team": "Las Vegas Raiders",
+  "closing_consensus": -6.0,
+  "home_margin": -3,
+  "home_score": 13,
+  "home_team": "Cleveland Browns",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
+ },
  "ed6d24ff979f9c71979fead577b0b3f7": {
   "away_score": 27,
   "away_team": "Tampa Bay Buccaneers",
@@ -1608,6 +1698,16 @@
   "home_team": "Las Vegas Raiders",
   "recorded_at": "2026-10-26T12:52:48+00:00",
   "week": 7
+ },
+ "f7d3ae7a8fe2438cef7d7d7bc67e31db": {
+  "away_score": 9,
+  "away_team": "New Orleans Saints",
+  "closing_consensus": -9.5,
+  "home_margin": 10,
+  "home_score": 19,
+  "home_team": "Cincinnati Bengals",
+  "recorded_at": "2026-11-30T19:00:09+00:00",
+  "week": 12
  },
  "f8e7f43f73aa983c5c99c189587f0118": {
   "away_score": 45,
