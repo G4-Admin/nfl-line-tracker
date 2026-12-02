@@ -519,15 +519,15 @@
   "away_team": "Minnesota Vikings",
   "commence_time": "2026-12-11T01:15:00Z",
   "current": {
-   "at": "2026-09-09T19:55:14+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -4.5,
-   "date": "2026-09-09",
-   "draftkings": -4.5,
-   "fanduel": null,
-   "max": -4.5,
-   "min": -4.5,
-   "n_books": 2,
+   "consensus": 5.5,
+   "date": "2026-12-02",
+   "draftkings": 6.0,
+   "fanduel": 6.5,
+   "max": 6.5,
+   "min": 5.0,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "01548e41e7ba5318bb25c9bc2a32f73d",
@@ -638,6 +638,18 @@
     "max": -4.5,
     "min": -4.5,
     "n_books": 2,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": 5.5,
+    "date": "2026-12-02",
+    "draftkings": 6.0,
+    "fanduel": 6.5,
+    "max": 6.5,
+    "min": 5.0,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -841,15 +853,15 @@
   "away_team": "Jacksonville Jaguars",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": -3.5,
    "consensus": -3.5,
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "draftkings": -3.5,
    "fanduel": -3.5,
    "max": -3.5,
    "min": -3.5,
-   "n_books": 8,
+   "n_books": 9,
    "williamhill_us": null
   },
   "game_id": "0236f9aa68d65ea03bd1ca025b749c20",
@@ -1081,6 +1093,18 @@
     "min": -3.5,
     "n_books": 8,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": -3.5,
+    "consensus": -3.5,
+    "date": "2026-12-02",
+    "draftkings": -3.5,
+    "fanduel": -3.5,
+    "max": -3.5,
+    "min": -3.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Chicago Bears",
@@ -1092,7 +1116,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": -3.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "0283a29e1b38ef78b29b904fd56a16dd": {
   "away_team": "Minnesota Vikings",
@@ -2302,14 +2334,14 @@
   "away_team": "Kansas City Chiefs",
   "commence_time": "2026-12-04T01:15:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 1.5,
-   "consensus": 2.0,
-   "date": "2026-11-30",
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 2.0,
+   "consensus": 2.5,
+   "date": "2026-12-02",
    "draftkings": 2.5,
-   "fanduel": 1.5,
+   "fanduel": 2.5,
    "max": 2.5,
-   "min": 1.5,
+   "min": 2.0,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -2506,6 +2538,18 @@
     "min": 1.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 2.0,
+    "consensus": 2.5,
+    "date": "2026-12-02",
+    "draftkings": 2.5,
+    "fanduel": 2.5,
+    "max": 2.5,
+    "min": 2.0,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Los Angeles Rams",
@@ -2517,7 +2561,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 2.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "07f552badfa8a565d1be22123713e4da": {
   "away_team": "New York Jets",
@@ -3310,10 +3362,10 @@
   "away_team": "Dallas Cowboys",
   "commence_time": "2026-12-08T01:15:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": -6.5,
    "consensus": -6.5,
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "draftkings": -6.5,
    "fanduel": -6.5,
    "max": -6.5,
@@ -3502,6 +3554,18 @@
     "min": -6.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": -6.5,
+    "consensus": -6.5,
+    "date": "2026-12-02",
+    "draftkings": -6.5,
+    "fanduel": -6.5,
+    "max": -6.5,
+    "min": -6.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Seattle Seahawks",
@@ -3513,7 +3577,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": -6.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "0f23afce92c2f0af28973c0a7533763e": {
   "away_team": "Cleveland Browns",
@@ -6394,17 +6466,17 @@
  },
  "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0": {
   "away_team": "Kansas City Chiefs",
-  "commence_time": "2026-12-13T21:25:00Z",
+  "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -1.5,
-   "date": "2026-09-13",
+   "consensus": -1.0,
+   "date": "2026-12-02",
    "draftkings": -1.5,
-   "fanduel": null,
-   "max": -1.5,
+   "fanduel": -1.5,
+   "max": 0.0,
    "min": -1.5,
-   "n_books": 2,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
@@ -6563,6 +6635,18 @@
     "max": -1.5,
     "min": -1.5,
     "n_books": 2,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -1.0,
+    "date": "2026-12-02",
+    "draftkings": -1.5,
+    "fanduel": -1.5,
+    "max": 0.0,
+    "min": -1.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -7416,13 +7500,13 @@
   "away_team": "Green Bay Packers",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": 6.5,
    "consensus": 6.5,
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "draftkings": 6.5,
-   "fanduel": 6.5,
-   "max": 6.5,
+   "fanduel": 7.0,
+   "max": 7.0,
    "min": 6.5,
    "n_books": 9,
    "williamhill_us": null
@@ -7656,6 +7740,18 @@
     "min": 6.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 6.5,
+    "consensus": 6.5,
+    "date": "2026-12-02",
+    "draftkings": 6.5,
+    "fanduel": 7.0,
+    "max": 7.0,
+    "min": 6.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "New Orleans Saints",
@@ -7667,7 +7763,15 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 6.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "1cf74afd313e9fd300e1462012b174cb": {
   "away_team": "New Orleans Saints",
@@ -10340,15 +10444,15 @@
   "away_team": "Houston Texans",
   "commence_time": "2026-12-07T01:20:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 3.0,
-   "consensus": 3.0,
-   "date": "2026-11-30",
-   "draftkings": 3.0,
-   "fanduel": 3.0,
-   "max": 3.0,
-   "min": 3.0,
-   "n_books": 8,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 2.5,
+   "consensus": 2.5,
+   "date": "2026-12-02",
+   "draftkings": 2.5,
+   "fanduel": 2.5,
+   "max": 2.5,
+   "min": 1.0,
+   "n_books": 9,
    "williamhill_us": null
   },
   "game_id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -10556,6 +10660,18 @@
     "min": 3.0,
     "n_books": 8,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 2.5,
+    "consensus": 2.5,
+    "date": "2026-12-02",
+    "draftkings": 2.5,
+    "fanduel": 2.5,
+    "max": 2.5,
+    "min": 1.0,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Pittsburgh Steelers",
@@ -10567,7 +10683,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 2.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "27f3994841ce8081c0b7349cf3d1e3d7": {
   "away_team": "Pittsburgh Steelers",
@@ -13042,15 +13166,15 @@
   "away_team": "Chicago Bears",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": 5.5,
-   "date": "2026-09-13",
-   "draftkings": 5.5,
-   "fanduel": null,
-   "max": 5.5,
-   "min": 5.5,
-   "n_books": 1,
+   "consensus": 16.0,
+   "date": "2026-12-02",
+   "draftkings": 15.5,
+   "fanduel": 15.5,
+   "max": 16.0,
+   "min": 15.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "2c6added7199a59f1e9dae8492c29da4",
@@ -13209,6 +13333,18 @@
     "max": 5.5,
     "min": 5.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": 16.0,
+    "date": "2026-12-02",
+    "draftkings": 15.5,
+    "fanduel": 15.5,
+    "max": 16.0,
+    "min": 15.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -14247,6 +14383,12 @@
    "date": "2026-09-01",
    "n_books": 2,
    "source": "baseline_at_setup"
+  },
+  "result": {
+   "away_score": 38,
+   "home_score": 20,
+   "margin": -18,
+   "recorded_at": "2026-12-02T02:12:26+00:00"
   },
   "week": 12,
   "week_open": {
@@ -19960,10 +20102,10 @@
   "away_team": "Buffalo Bills",
   "commence_time": "2026-12-06T21:25:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 9.5,
-   "consensus": 10.0,
-   "date": "2026-11-30",
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 10.0,
+   "consensus": 9.5,
+   "date": "2026-12-02",
    "draftkings": 9.5,
    "fanduel": 9.5,
    "max": 10.0,
@@ -20152,6 +20294,18 @@
     "min": 9.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 10.0,
+    "consensus": 9.5,
+    "date": "2026-12-02",
+    "draftkings": 9.5,
+    "fanduel": 9.5,
+    "max": 10.0,
+    "min": 9.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "New England Patriots",
@@ -20163,7 +20317,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 9.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "415fc42e72888c63e82f7bce24c65391": {
   "away_team": "Dallas Cowboys",
@@ -22280,15 +22442,15 @@
   "away_team": "Indianapolis Colts",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -5.5,
-   "date": "2026-09-13",
-   "draftkings": -5.5,
-   "fanduel": null,
-   "max": -5.5,
-   "min": -5.5,
-   "n_books": 2,
+   "consensus": -3.0,
+   "date": "2026-12-02",
+   "draftkings": -3.5,
+   "fanduel": -3.5,
+   "max": -3.0,
+   "min": -3.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "45203f985f8d1567ad19b0617dd267f8",
@@ -22447,6 +22609,18 @@
     "max": -5.5,
     "min": -5.5,
     "n_books": 2,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -3.0,
+    "date": "2026-12-02",
+    "draftkings": -3.5,
+    "fanduel": -3.5,
+    "max": -3.0,
+    "min": -3.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -23506,15 +23680,15 @@
   "away_team": "Los Angeles Chargers",
   "commence_time": "2026-12-13T21:05:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": 5.5,
-   "date": "2026-09-13",
-   "draftkings": 5.5,
-   "fanduel": null,
-   "max": 5.5,
-   "min": 5.5,
-   "n_books": 1,
+   "consensus": -3.5,
+   "date": "2026-12-02",
+   "draftkings": -3.0,
+   "fanduel": -3.5,
+   "max": -3.0,
+   "min": -3.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "484c491dc1dee090d740ba077b7d9709",
@@ -23673,6 +23847,18 @@
     "max": 5.5,
     "min": 5.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -3.5,
+    "date": "2026-12-02",
+    "draftkings": -3.0,
+    "fanduel": -3.5,
+    "max": -3.0,
+    "min": -3.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -25840,15 +26026,15 @@
   "away_team": "Denver Broncos",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": 5.5,
-   "date": "2026-09-13",
-   "draftkings": 5.5,
-   "fanduel": null,
-   "max": 5.5,
-   "min": 5.5,
-   "n_books": 1,
+   "consensus": 3.0,
+   "date": "2026-12-02",
+   "draftkings": 3.5,
+   "fanduel": 3.0,
+   "max": 3.5,
+   "min": 3.0,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "5185ace33aebc87d39074147940f2fa5",
@@ -26007,6 +26193,18 @@
     "max": 5.5,
     "min": 5.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": 3.0,
+    "date": "2026-12-02",
+    "draftkings": 3.5,
+    "fanduel": 3.0,
+    "max": 3.5,
+    "min": 3.0,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -28925,15 +29123,15 @@
   "away_team": "Houston Texans",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": 1.5,
-   "date": "2026-09-13",
-   "draftkings": 1.5,
-   "fanduel": null,
-   "max": 1.5,
-   "min": 1.5,
-   "n_books": 1,
+   "consensus": 2.5,
+   "date": "2026-12-02",
+   "draftkings": 2.5,
+   "fanduel": 2.5,
+   "max": 2.5,
+   "min": 2.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "5dc9cb8fba610d682dc670ae4e7d59f3",
@@ -29092,6 +29290,18 @@
     "max": 1.5,
     "min": 1.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": 2.5,
+    "date": "2026-12-02",
+    "draftkings": 2.5,
+    "fanduel": 2.5,
+    "max": 2.5,
+    "min": 2.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -31379,15 +31589,15 @@
   "away_team": "Los Angeles Rams",
   "commence_time": "2026-12-13T21:25:00Z",
   "current": {
-   "at": "2026-09-10T15:06:26+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": 1.5,
-   "date": "2026-09-10",
-   "draftkings": 1.5,
-   "fanduel": null,
-   "max": 1.5,
-   "min": 1.5,
-   "n_books": 1,
+   "consensus": -3.5,
+   "date": "2026-12-02",
+   "draftkings": -3.5,
+   "fanduel": -3.5,
+   "max": -3.5,
+   "min": -3.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "6174916c7e2df8d1b80a88cfbd259d44",
@@ -31510,6 +31720,18 @@
     "max": 1.5,
     "min": 1.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -3.5,
+    "date": "2026-12-02",
+    "draftkings": -3.5,
+    "fanduel": -3.5,
+    "max": -3.5,
+    "min": -3.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -32747,15 +32969,15 @@
   "away_team": "Pittsburgh Steelers",
   "commence_time": "2026-12-15T01:15:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -3.0,
-   "date": "2026-09-13",
-   "draftkings": -3.0,
-   "fanduel": null,
-   "max": -3.0,
-   "min": -3.0,
-   "n_books": 2,
+   "consensus": -6.5,
+   "date": "2026-12-02",
+   "draftkings": -7.0,
+   "fanduel": -6.5,
+   "max": -6.5,
+   "min": -7.0,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
@@ -32914,6 +33136,18 @@
     "max": -3.0,
     "min": -3.0,
     "n_books": 2,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -6.5,
+    "date": "2026-12-02",
+    "draftkings": -7.0,
+    "fanduel": -6.5,
+    "max": -6.5,
+    "min": -7.0,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -44463,16 +44697,16 @@
  },
  "9a55467e1cd6310ae2af20d8154612e1": {
   "away_team": "Miami Dolphins",
-  "commence_time": "2026-12-06T18:00:00Z",
+  "commence_time": "2026-12-06T21:05:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": -15.0,
-   "consensus": -15.0,
-   "date": "2026-11-30",
-   "draftkings": -14.5,
-   "fanduel": -15.5,
-   "max": -14.5,
-   "min": -15.5,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": -16.5,
+   "consensus": -16.5,
+   "date": "2026-12-02",
+   "draftkings": -16.5,
+   "fanduel": -16.5,
+   "max": -15.5,
+   "min": -16.5,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -44681,6 +44915,18 @@
     "min": -15.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": -16.5,
+    "consensus": -16.5,
+    "date": "2026-12-02",
+    "draftkings": -16.5,
+    "fanduel": -16.5,
+    "max": -15.5,
+    "min": -16.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Denver Broncos",
@@ -44692,7 +44938,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": -16.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "9b825e6518156008da499be041975fdd": {
   "away_team": "Chicago Bears",
@@ -46603,15 +46857,15 @@
   "away_team": "Tennessee Titans",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -7.5,
-   "date": "2026-09-13",
-   "draftkings": -7.5,
-   "fanduel": null,
-   "max": -7.5,
-   "min": -7.5,
-   "n_books": 1,
+   "consensus": -12.5,
+   "date": "2026-12-02",
+   "draftkings": -12.5,
+   "fanduel": -11.5,
+   "max": -11.5,
+   "min": -12.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "a31f461ccd92e1072f23ccfae281ae9a",
@@ -46771,6 +47025,18 @@
     "min": -7.5,
     "n_books": 1,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -12.5,
+    "date": "2026-12-02",
+    "draftkings": -12.5,
+    "fanduel": -11.5,
+    "max": -11.5,
+    "min": -12.5,
+    "n_books": 6,
+    "williamhill_us": null
    }
   ],
   "home_team": "Detroit Lions",
@@ -46788,14 +47054,14 @@
   "away_team": "San Francisco 49ers",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 6.0,
-   "consensus": 6.0,
-   "date": "2026-11-30",
-   "draftkings": 6.0,
-   "fanduel": 5.5,
-   "max": 6.0,
-   "min": 5.5,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 6.5,
+   "consensus": 6.5,
+   "date": "2026-12-02",
+   "draftkings": 6.5,
+   "fanduel": 6.5,
+   "max": 6.5,
+   "min": 6.5,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -46968,6 +47234,18 @@
     "min": 5.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 6.5,
+    "consensus": 6.5,
+    "date": "2026-12-02",
+    "draftkings": 6.5,
+    "fanduel": 6.5,
+    "max": 6.5,
+    "min": 6.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "New York Giants",
@@ -46979,7 +47257,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 6.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "a73a76599a4f3422803e57bd8f61b626": {
   "away_team": "Detroit Lions",
@@ -48755,14 +49041,14 @@
   "away_team": "Washington Commanders",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 5.5,
-   "consensus": 5.5,
-   "date": "2026-11-30",
-   "draftkings": 5.5,
-   "fanduel": 5.5,
-   "max": 6.0,
-   "min": 5.5,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 4.5,
+   "consensus": 5.0,
+   "date": "2026-12-02",
+   "draftkings": 4.5,
+   "fanduel": 4.5,
+   "max": 5.0,
+   "min": 4.5,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -48995,6 +49281,18 @@
     "min": 5.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 4.5,
+    "consensus": 5.0,
+    "date": "2026-12-02",
+    "draftkings": 4.5,
+    "fanduel": 4.5,
+    "max": 5.0,
+    "min": 4.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Tennessee Titans",
@@ -49006,7 +49304,15 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 5.0,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "aee7eae1849ebb103b9bf233e9741392": {
   "away_team": "Carolina Panthers",
@@ -50553,15 +50859,15 @@
   "away_team": "Cincinnati Bengals",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 7.5,
-   "consensus": 7.0,
-   "date": "2026-11-30",
-   "draftkings": 7.0,
-   "fanduel": 7.5,
-   "max": 7.5,
-   "min": 7.0,
-   "n_books": 8,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 6.5,
+   "consensus": 6.5,
+   "date": "2026-12-02",
+   "draftkings": 6.5,
+   "fanduel": 6.5,
+   "max": 7.0,
+   "min": 6.5,
+   "n_books": 9,
    "williamhill_us": null
   },
   "game_id": "b447fab53534af892f98a74eae26c1c6",
@@ -50793,6 +51099,18 @@
     "min": 7.0,
     "n_books": 8,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 6.5,
+    "consensus": 6.5,
+    "date": "2026-12-02",
+    "draftkings": 6.5,
+    "fanduel": 6.5,
+    "max": 7.0,
+    "min": 6.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Cleveland Browns",
@@ -50804,7 +51122,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 6.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "b5700b4d938fd94429f60d4622cc9c0a": {
   "away_team": "Miami Dolphins",
@@ -53404,15 +53730,15 @@
   "away_team": "Tampa Bay Buccaneers",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -6.0,
-   "date": "2026-09-13",
-   "draftkings": -6.0,
-   "fanduel": null,
-   "max": -6.0,
-   "min": -6.0,
-   "n_books": 2,
+   "consensus": -2.0,
+   "date": "2026-12-02",
+   "draftkings": -1.5,
+   "fanduel": -1.5,
+   "max": -1.5,
+   "min": -2.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "bec99e2f2b4c80e345731d69ee38d831",
@@ -53571,6 +53897,18 @@
     "max": -6.0,
     "min": -6.0,
     "n_books": 2,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -2.0,
+    "date": "2026-12-02",
+    "draftkings": -1.5,
+    "fanduel": -1.5,
+    "max": -1.5,
+    "min": -2.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -53774,13 +54112,13 @@
   "away_team": "Carolina Panthers",
   "commence_time": "2026-12-06T21:25:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": -6.0,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": -6.5,
    "consensus": -6.5,
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "draftkings": -6.5,
    "fanduel": -6.5,
-   "max": -5.5,
+   "max": -6.5,
    "min": -6.5,
    "n_books": 9,
    "williamhill_us": null
@@ -54014,6 +54352,18 @@
     "min": -6.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": -6.5,
+    "consensus": -6.5,
+    "date": "2026-12-02",
+    "draftkings": -6.5,
+    "fanduel": -6.5,
+    "max": -6.5,
+    "min": -6.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Minnesota Vikings",
@@ -54025,7 +54375,15 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": -6.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "c1d3fcec25aaeb06ebd2244d33d338e0": {
   "away_team": "New Orleans Saints",
@@ -54916,15 +55274,15 @@
   "away_team": "Buffalo Bills",
   "commence_time": "2026-12-14T01:20:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -1.5,
-   "date": "2026-09-13",
-   "draftkings": -1.5,
-   "fanduel": null,
-   "max": -1.5,
-   "min": -1.5,
-   "n_books": 1,
+   "consensus": 3.0,
+   "date": "2026-12-02",
+   "draftkings": 3.0,
+   "fanduel": 3.0,
+   "max": 3.0,
+   "min": 2.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "c4877c048defcb80e0ab37c0688f37f6",
@@ -55083,6 +55441,18 @@
     "max": -1.5,
     "min": -1.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": 3.0,
+    "date": "2026-12-02",
+    "draftkings": 3.0,
+    "fanduel": 3.0,
+    "max": 3.0,
+    "min": 2.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -56430,14 +56800,14 @@
   "away_team": "Detroit Lions",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": 4.5,
-   "consensus": 4.5,
-   "date": "2026-11-30",
-   "draftkings": 4.5,
-   "fanduel": 4.5,
-   "max": 4.5,
-   "min": 4.0,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": 5.5,
+   "consensus": 5.5,
+   "date": "2026-12-02",
+   "draftkings": 5.5,
+   "fanduel": 5.5,
+   "max": 5.5,
+   "min": 5.5,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -56670,6 +57040,18 @@
     "min": 4.0,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 5.5,
+    "consensus": 5.5,
+    "date": "2026-12-02",
+    "draftkings": 5.5,
+    "fanduel": 5.5,
+    "max": 5.5,
+    "min": 5.5,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Atlanta Falcons",
@@ -56681,7 +57063,15 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 5.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "c96a3e9e40569b4ed5a546dff131c61d": {
   "away_team": "Washington Commanders",
@@ -61667,15 +62057,15 @@
   "away_team": "New Orleans Saints",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -2.5,
-   "date": "2026-09-13",
-   "draftkings": -2.5,
-   "fanduel": null,
-   "max": -2.5,
-   "min": -2.5,
-   "n_books": 2,
+   "consensus": -6.5,
+   "date": "2026-12-02",
+   "draftkings": -6.5,
+   "fanduel": -6.5,
+   "max": -6.5,
+   "min": -6.5,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "dcc7b377d3b3ec990304612bbef47d3d",
@@ -61834,6 +62224,18 @@
     "max": -2.5,
     "min": -2.5,
     "n_books": 2,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -6.5,
+    "date": "2026-12-02",
+    "draftkings": -6.5,
+    "fanduel": -6.5,
+    "max": -6.5,
+    "min": -6.5,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -68745,14 +69147,14 @@
   "away_team": "Philadelphia Eagles",
   "commence_time": "2026-12-06T21:05:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": 4.5,
    "consensus": 4.5,
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "draftkings": 4.5,
    "fanduel": 4.5,
    "max": 4.5,
-   "min": 4.5,
+   "min": 4.0,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -68985,6 +69387,18 @@
     "min": 4.5,
     "n_books": 9,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": 4.5,
+    "consensus": 4.5,
+    "date": "2026-12-02",
+    "draftkings": 4.5,
+    "fanduel": 4.5,
+    "max": 4.5,
+    "min": 4.0,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Arizona Cardinals",
@@ -68996,21 +69410,29 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": 4.5,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "f5ab9d8455daf9e2a6c4c443fe0cd19f": {
   "away_team": "New York Giants",
   "commence_time": "2026-12-13T21:25:00Z",
   "current": {
-   "at": "2026-09-09T19:55:14+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
-   "consensus": -7.5,
-   "date": "2026-09-09",
-   "draftkings": -7.5,
-   "fanduel": null,
-   "max": -7.5,
-   "min": -7.5,
-   "n_books": 1,
+   "consensus": -7.0,
+   "date": "2026-12-02",
+   "draftkings": -7.0,
+   "fanduel": -7.0,
+   "max": -7.0,
+   "min": -7.0,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
@@ -69121,6 +69543,18 @@
     "max": -7.5,
     "min": -7.5,
     "n_books": 1,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -7.0,
+    "date": "2026-12-02",
+    "draftkings": -7.0,
+    "fanduel": -7.0,
+    "max": -7.0,
+    "min": -7.0,
+    "n_books": 6,
     "williamhill_us": null
    }
   ],
@@ -69926,15 +70360,15 @@
   "away_team": "Atlanta Falcons",
   "commence_time": "2026-12-13T18:00:00Z",
   "current": {
-   "at": "2026-09-13T14:54:11+00:00",
+   "at": "2026-12-02T02:08:14+00:00",
    "betmgm": null,
    "consensus": -1.5,
-   "date": "2026-09-13",
+   "date": "2026-12-02",
    "draftkings": -1.5,
-   "fanduel": null,
+   "fanduel": -1.5,
    "max": -1.5,
    "min": -1.5,
-   "n_books": 1,
+   "n_books": 6,
    "williamhill_us": null
   },
   "game_id": "f7fba6b1804e02292ee0ce4738484258",
@@ -70094,6 +70528,18 @@
     "min": -1.5,
     "n_books": 1,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": null,
+    "consensus": -1.5,
+    "date": "2026-12-02",
+    "draftkings": -1.5,
+    "fanduel": -1.5,
+    "max": -1.5,
+    "min": -1.5,
+    "n_books": 6,
+    "williamhill_us": null
    }
   ],
   "home_team": "Cleveland Browns",
@@ -70111,15 +70557,15 @@
   "away_team": "Los Angeles Chargers",
   "commence_time": "2026-12-06T18:00:00Z",
   "current": {
-   "at": "2026-11-30T19:00:06+00:00",
-   "betmgm": -6.5,
-   "consensus": -6.5,
-   "date": "2026-11-30",
-   "draftkings": -6.5,
+   "at": "2026-12-02T02:08:14+00:00",
+   "betmgm": -7.0,
+   "consensus": -7.0,
+   "date": "2026-12-02",
+   "draftkings": -7.0,
    "fanduel": -6.5,
    "max": -6.5,
    "min": -7.0,
-   "n_books": 8,
+   "n_books": 9,
    "williamhill_us": null
   },
   "game_id": "f8a92363386bd337975650879086cca6",
@@ -70351,6 +70797,18 @@
     "min": -7.0,
     "n_books": 8,
     "williamhill_us": null
+   },
+   {
+    "at": "2026-12-02T02:08:14+00:00",
+    "betmgm": -7.0,
+    "consensus": -7.0,
+    "date": "2026-12-02",
+    "draftkings": -7.0,
+    "fanduel": -6.5,
+    "max": -6.5,
+    "min": -7.0,
+    "n_books": 9,
+    "williamhill_us": null
    }
   ],
   "home_team": "Tampa Bay Buccaneers",
@@ -70362,7 +70820,15 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
-  "week": 13
+  "week": 13,
+  "week_open": {
+   "at": "2026-12-02T02:08:14+00:00",
+   "consensus": -7.0,
+   "date": "2026-12-02",
+   "days_late": 1,
+   "expected_on": "2026-12-01",
+   "n_books": 9
+  }
  },
  "f8e7f43f73aa983c5c99c189587f0118": {
   "away_team": "Detroit Lions",

@@ -329,6 +329,16 @@
   "recorded_at": "2026-10-12T20:15:16+00:00",
   "week": 5
  },
+ "2cdaecba7c0bff9b58a48a82e6ee17a7": {
+  "away_score": 38,
+  "away_team": "Carolina Panthers",
+  "closing_consensus": -3.5,
+  "home_margin": -18,
+  "home_score": 20,
+  "home_team": "Tampa Bay Buccaneers",
+  "recorded_at": "2026-12-02T02:12:26+00:00",
+  "week": 12
+ },
  "2e523fcb0497aa689473e290eb2b97de": {
   "away_score": 35,
   "away_team": "Las Vegas Raiders",
