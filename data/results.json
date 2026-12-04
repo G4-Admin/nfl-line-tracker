@@ -49,6 +49,16 @@
   "recorded_at": "2026-09-21T17:00:02+00:00",
   "week": 2
  },
+ "06e52a676b516186989e3b181a37c8a7": {
+  "away_score": 17,
+  "away_team": "Kansas City Chiefs",
+  "closing_consensus": 1.5,
+  "home_margin": -7,
+  "home_score": 10,
+  "home_team": "Los Angeles Rams",
+  "recorded_at": "2026-12-04T14:42:36+00:00",
+  "week": 13
+ },
  "07f552badfa8a565d1be22123713e4da": {
   "away_score": 24,
   "away_team": "New York Jets",
