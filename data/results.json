@@ -89,6 +89,16 @@
   "recorded_at": "2026-10-19T13:02:24+00:00",
   "week": 6
  },
+ "0db4646c964ecdff19957373fe707546": {
+  "away_score": 10,
+  "away_team": "Dallas Cowboys",
+  "closing_consensus": -6.0,
+  "home_margin": 26,
+  "home_score": 36,
+  "home_team": "Seattle Seahawks",
+  "recorded_at": "2026-12-08T18:10:29+00:00",
+  "week": 13
+ },
  "1057d50949844ddf483da9c8c20354be": {
   "away_score": 31,
   "away_team": "Buffalo Bills",
