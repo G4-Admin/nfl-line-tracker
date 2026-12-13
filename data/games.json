@@ -7123,6 +7123,12 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
+  "result": {
+   "away_score": 20,
+   "home_score": 30,
+   "margin": 10,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
+  },
   "week": 14,
   "week_open": {
    "at": "2026-12-08T18:10:26+00:00",
@@ -14152,6 +14158,12 @@
    "date": "2026-09-01",
    "n_books": 1,
    "source": "baseline_at_setup"
+  },
+  "result": {
+   "away_score": 29,
+   "home_score": 23,
+   "margin": -6,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
   },
   "week": 14,
   "week_open": {
@@ -23707,6 +23719,12 @@
    "n_books": 2,
    "source": "baseline_at_setup"
   },
+  "result": {
+   "away_score": 27,
+   "home_score": 0,
+   "margin": -27,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
+  },
   "week": 14,
   "week_open": {
    "at": "2026-12-08T18:10:26+00:00",
@@ -30820,6 +30838,12 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
+  "result": {
+   "away_score": 19,
+   "home_score": 22,
+   "margin": 3,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
+  },
   "week": 14,
   "week_open": {
    "at": "2026-12-08T18:10:26+00:00",
@@ -33101,17 +33125,17 @@
  },
  "6174916c7e2df8d1b80a88cfbd259d44": {
   "away_team": "Los Angeles Rams",
-  "commence_time": "2026-12-13T21:25:00Z",
+  "commence_time": "2026-12-13T21:28:00Z",
   "current": {
-   "at": "2026-12-12T21:59:33+00:00",
-   "betmgm": -5.5,
-   "consensus": -5.5,
-   "date": "2026-12-12",
-   "draftkings": -5.5,
+   "at": "2026-12-13T21:23:05+00:00",
+   "betmgm": -5.0,
+   "consensus": -5.0,
+   "date": "2026-12-13",
+   "draftkings": -4.5,
    "fanduel": -5.5,
-   "max": -5.5,
+   "max": -4.5,
    "min": -5.5,
-   "n_books": 8,
+   "n_books": 9,
    "williamhill_us": null
   },
   "game_id": "6174916c7e2df8d1b80a88cfbd259d44",
@@ -33330,6 +33354,18 @@
     "max": -5.5,
     "min": -5.5,
     "n_books": 8,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-13T21:23:05+00:00",
+    "betmgm": -5.0,
+    "consensus": -5.0,
+    "date": "2026-12-13",
+    "draftkings": -4.5,
+    "fanduel": -5.5,
+    "max": -4.5,
+    "min": -5.5,
+    "n_books": 9,
     "williamhill_us": null
    }
   ],
@@ -34575,10 +34611,10 @@
   "away_team": "Pittsburgh Steelers",
   "commence_time": "2026-12-15T01:15:00Z",
   "current": {
-   "at": "2026-12-12T21:59:33+00:00",
+   "at": "2026-12-13T21:23:05+00:00",
    "betmgm": -6.5,
    "consensus": -6.5,
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "draftkings": -6.5,
    "fanduel": -6.5,
    "max": -6.5,
@@ -34869,6 +34905,18 @@
     "betmgm": -6.5,
     "consensus": -6.5,
     "date": "2026-12-12",
+    "draftkings": -6.5,
+    "fanduel": -6.5,
+    "max": -6.5,
+    "min": -6.5,
+    "n_books": 9,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-13T21:23:05+00:00",
+    "betmgm": -6.5,
+    "consensus": -6.5,
+    "date": "2026-12-13",
     "draftkings": -6.5,
     "fanduel": -6.5,
     "max": -6.5,
@@ -49196,6 +49244,12 @@
    "n_books": 1,
    "source": "baseline_at_setup"
   },
+  "result": {
+   "away_score": 24,
+   "home_score": 31,
+   "margin": 7,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
+  },
   "week": 14,
   "week_open": {
    "at": "2026-12-08T18:10:26+00:00",
@@ -57870,10 +57924,10 @@
   "away_team": "Buffalo Bills",
   "commence_time": "2026-12-14T01:20:00Z",
   "current": {
-   "at": "2026-12-12T21:59:33+00:00",
+   "at": "2026-12-13T21:23:05+00:00",
    "betmgm": 2.5,
    "consensus": 2.5,
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "draftkings": 2.5,
    "fanduel": 2.5,
    "max": 2.5,
@@ -58164,6 +58218,18 @@
     "betmgm": 2.5,
     "consensus": 2.5,
     "date": "2026-12-12",
+    "draftkings": 2.5,
+    "fanduel": 2.5,
+    "max": 2.5,
+    "min": 2.0,
+    "n_books": 9,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-13T21:23:05+00:00",
+    "betmgm": 2.5,
+    "consensus": 2.5,
+    "date": "2026-12-13",
     "draftkings": 2.5,
     "fanduel": 2.5,
     "max": 2.5,
@@ -65193,6 +65259,12 @@
    "date": "2026-09-01",
    "n_books": 2,
    "source": "baseline_at_setup"
+  },
+  "result": {
+   "away_score": 35,
+   "home_score": 52,
+   "margin": 17,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
   },
   "week": 14,
   "week_open": {
@@ -72480,14 +72552,14 @@
   "away_team": "New York Giants",
   "commence_time": "2026-12-13T21:25:00Z",
   "current": {
-   "at": "2026-12-12T21:59:33+00:00",
+   "at": "2026-12-13T21:23:05+00:00",
    "betmgm": -9.0,
-   "consensus": -9.0,
-   "date": "2026-12-12",
+   "consensus": -9.5,
+   "date": "2026-12-13",
    "draftkings": -9.5,
-   "fanduel": -8.5,
-   "max": -8.5,
-   "min": -9.5,
+   "fanduel": -9.5,
+   "max": -9.0,
+   "min": -10.5,
    "n_books": 9,
    "williamhill_us": null
   },
@@ -72730,6 +72802,18 @@
     "fanduel": -8.5,
     "max": -8.5,
     "min": -9.5,
+    "n_books": 9,
+    "williamhill_us": null
+   },
+   {
+    "at": "2026-12-13T21:23:05+00:00",
+    "betmgm": -9.0,
+    "consensus": -9.5,
+    "date": "2026-12-13",
+    "draftkings": -9.5,
+    "fanduel": -9.5,
+    "max": -9.0,
+    "min": -10.5,
     "n_books": 9,
     "williamhill_us": null
    }
@@ -73854,6 +73938,12 @@
    "date": "2026-09-01",
    "n_books": 1,
    "source": "baseline_at_setup"
+  },
+  "result": {
+   "away_score": 13,
+   "home_score": 27,
+   "margin": 14,
+   "recorded_at": "2026-12-13T21:23:08+00:00"
   },
   "week": 14,
   "week_open": {

@@ -179,6 +179,16 @@
   "recorded_at": "2026-11-10T14:47:06+00:00",
   "week": 9
  },
+ "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0": {
+  "away_score": 20,
+  "away_team": "Kansas City Chiefs",
+  "closing_consensus": 2.5,
+  "home_margin": 10,
+  "home_score": 30,
+  "home_team": "Cincinnati Bengals",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
+ },
  "1940706a79cbcbafacdcbf231069716b": {
   "away_score": 24,
   "away_team": "Las Vegas Raiders",
@@ -368,6 +378,16 @@
   "home_team": "Houston Texans",
   "recorded_at": "2026-10-26T12:52:48+00:00",
   "week": 7
+ },
+ "2c6added7199a59f1e9dae8492c29da4": {
+  "away_score": 29,
+  "away_team": "Chicago Bears",
+  "closing_consensus": 16.5,
+  "home_margin": -6,
+  "home_score": 23,
+  "home_team": "Miami Dolphins",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
  },
  "2caea57b1e5cfbba1334cfbfd46f6771": {
   "away_score": 7,
@@ -619,6 +639,16 @@
   "recorded_at": "2026-11-09T16:06:56+00:00",
   "week": 9
  },
+ "45203f985f8d1567ad19b0617dd267f8": {
+  "away_score": 27,
+  "away_team": "Indianapolis Colts",
+  "closing_consensus": -3.0,
+  "home_margin": -27,
+  "home_score": 0,
+  "home_team": "Philadelphia Eagles",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
+ },
  "4527f57f5bc32742d8194af1ccf7da7e": {
   "away_score": 33,
   "away_team": "Baltimore Ravens",
@@ -808,6 +838,16 @@
   "home_team": "Green Bay Packers",
   "recorded_at": "2026-11-16T15:36:48+00:00",
   "week": 10
+ },
+ "5dc9cb8fba610d682dc670ae4e7d59f3": {
+  "away_score": 19,
+  "away_team": "Houston Texans",
+  "closing_consensus": 3.0,
+  "home_margin": 3,
+  "home_score": 22,
+  "home_team": "Washington Commanders",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
  },
  "5dce18baccec5d3ad5fb3a3ce52f7619": {
   "away_score": 27,
@@ -1279,6 +1319,16 @@
   "recorded_at": "2026-10-12T20:15:16+00:00",
   "week": 5
  },
+ "a31f461ccd92e1072f23ccfae281ae9a": {
+  "away_score": 24,
+  "away_team": "Tennessee Titans",
+  "closing_consensus": -10.0,
+  "home_margin": 7,
+  "home_score": 31,
+  "home_team": "Detroit Lions",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
+ },
  "a5495c3360b3bb13da76ba23a675c9ef": {
   "away_score": 33,
   "away_team": "San Francisco 49ers",
@@ -1649,6 +1699,16 @@
   "recorded_at": "2026-11-09T16:06:56+00:00",
   "week": 9
  },
+ "dcc7b377d3b3ec990304612bbef47d3d": {
+  "away_score": 35,
+  "away_team": "New Orleans Saints",
+  "closing_consensus": -5.5,
+  "home_margin": 17,
+  "home_score": 52,
+  "home_team": "Carolina Panthers",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
+ },
  "e0cbd266dcf997089203a1b33ba0333d": {
   "away_score": 30,
   "away_team": "Kansas City Chiefs",
@@ -1858,6 +1918,16 @@
   "home_team": "Cincinnati Bengals",
   "recorded_at": "2026-11-30T19:00:09+00:00",
   "week": 12
+ },
+ "f7fba6b1804e02292ee0ce4738484258": {
+  "away_score": 13,
+  "away_team": "Atlanta Falcons",
+  "closing_consensus": -3.0,
+  "home_margin": 14,
+  "home_score": 27,
+  "home_team": "Cleveland Browns",
+  "recorded_at": "2026-12-13T21:23:08+00:00",
+  "week": 14
  },
  "f8a92363386bd337975650879086cca6": {
   "away_score": 12,
