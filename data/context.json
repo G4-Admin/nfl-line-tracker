@@ -10,38 +10,6 @@
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Brian Parker II",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Connor Lew",
-      "position": "Center",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Jalen Davis",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Mitchell Tinsley",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
      }
     ],
     "home": [
@@ -54,11 +22,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Haynes King",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -71,17 +39,17 @@
      },
      {
       "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Sam Hecht",
-      "position": "Center",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
       "detail": "Knee",
       "name": "Darren Waller",
       "position": "Tight End",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Groin",
+      "name": "Devin Lloyd",
+      "position": "Linebacker",
       "status": "Out",
       "tier": 3
      },
@@ -101,8 +69,8 @@
     "gust_mph": 23.0,
     "precip_pct": 8,
     "roofed": false,
-    "temp_f": 47.1,
-    "wind_mph": 13.8,
+    "temp_f": 49.7,
+    "wind_mph": 11.6,
     "windy": false
    }
   },
@@ -110,11 +78,11 @@
    "injuries": {
     "away": [
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Nick Mullens",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -142,30 +110,30 @@
       "tier": 2
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Chase Lundt",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
       "changed_on": "2026-12-09",
       "detail": "Knee - ACL",
       "name": "Jadarian Price",
       "position": "Running Back",
       "status": "Injured Reserve",
       "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Hamstring",
+      "name": "Nehemiah Pritchett",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
      }
     ],
     "home": [
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Ajani Cornelius",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "Joe Milton III",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
      },
      {
       "changed_on": "2026-12-11",
@@ -212,11 +180,11 @@
    "kickoff": "2026-12-19T22:00:00Z",
    "matchup": "Seattle Seahawks @ Philadelphia Eagles",
    "weather": {
-    "gust_mph": 7.2,
+    "gust_mph": 3.6,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 45.8,
-    "wind_mph": 5.1,
+    "temp_f": 42.2,
+    "wind_mph": 3.3,
     "windy": false
    }
   },
@@ -224,50 +192,26 @@
    "injuries": {
     "away": [
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Taylen Green",
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "Shedeur Sanders",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
-      "name": "Parker Brailsford",
-      "position": "Center",
-      "status": "Out",
-      "tier": 2
+      "name": "Taylen Green",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
      },
      {
-      "changed_on": "2026-12-09",
-      "detail": "Lower Leg",
-      "name": "Carson Schwesinger",
-      "position": "Linebacker",
-      "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Dillon Bell",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Isaiah Bond",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Justin Jefferson",
-      "position": "Linebacker",
+      "changed_on": "2026-12-11",
+      "detail": "Concussion",
+      "name": "Quinshon Judkins",
+      "position": "Running Back",
       "status": "Out",
       "tier": 3
      }
@@ -282,36 +226,12 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-05",
-      "detail": "Hamstring",
-      "name": "Jameis Winston",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
       "changed_on": "2026-12-11",
       "detail": "Knee - Meniscus",
       "name": "Jaxson Dart",
       "position": "Quarterback",
       "status": "Injured Reserve",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Aaron Stinnie",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "J.C. Davis",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
      },
      {
       "changed_on": "2026-12-13",
@@ -326,17 +246,41 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Cleveland Browns @ New York Giants",
    "weather": {
-    "gust_mph": 40.3,
-    "precip_pct": 4,
+    "gust_mph": 10.7,
+    "precip_pct": 1,
     "roofed": false,
-    "temp_f": 36.8,
-    "wind_mph": 19.9,
-    "windy": true
+    "temp_f": 42.8,
+    "wind_mph": 2.1,
+    "windy": false
    }
   },
   "29211b6e78461220a2833184233f70e5": {
    "injuries": {
     "away": [
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Coach's Decision",
+      "name": "Bryan Thomas Jr.",
+      "position": "Defensive End",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Coach's Decision",
+      "name": "CJ Williams",
+      "position": "Wide Receiver",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Coach's Decision",
+      "name": "Chris Rodriguez Jr.",
+      "position": "Running Back",
+      "status": "Out",
+      "tier": 3
+     },
      {
       "changed_on": "2026-12-08",
       "detail": "Neck",
@@ -356,6 +300,14 @@
     ],
     "home": [
      {
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "C.J. Stroud",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
+     {
       "changed_on": "2026-12-11",
       "detail": "Groin",
       "name": "Aireontae Ersery",
@@ -372,22 +324,6 @@
       "tier": 2
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Wyatt Teller",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Brevin Jordan",
-      "position": "Tight End",
-      "status": "Out",
-      "tier": 3
-     },
-     {
       "changed_on": "2026-12-09",
       "detail": "Foot",
       "name": "David Montgomery",
@@ -402,6 +338,14 @@
       "position": "Linebacker",
       "status": "Out",
       "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Hip",
+      "name": "Kayshon Boutte",
+      "position": "Wide Receiver",
+      "status": "Out",
+      "tier": 3
      }
     ]
    },
@@ -414,6 +358,14 @@
   "2f4b1899c1c278947920e0254b682d90": {
    "injuries": {
     "away": [
+     {
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "Jacoby Brissett",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
      {
       "changed_on": "2026-12-02",
       "detail": "Thumb",
@@ -431,14 +383,6 @@
       "tier": 2
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Adam Randall",
-      "position": "Running Back",
-      "status": "Out",
-      "tier": 3
-     },
-     {
       "changed_on": "2026-12-10",
       "detail": "Quadriceps",
       "name": "Bilhal Kone",
@@ -448,28 +392,28 @@
      },
      {
       "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Chandler Rivers",
-      "position": "Cornerback",
+      "detail": "Illness",
+      "name": "Rashod Bateman",
+      "position": "Wide Receiver",
       "status": "Out",
       "tier": 3
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Illness",
-      "name": "Rashod Bateman",
-      "position": "Wide Receiver",
+      "changed_on": "2026-12-11",
+      "detail": "Elbow",
+      "name": "Trey Hendrickson",
+      "position": "Linebacker",
       "status": "Out",
       "tier": 3
      }
     ],
     "home": [
      {
-      "changed_on": "2026-11-30",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Drew Allar",
       "position": "Quarterback",
-      "status": "Active",
+      "status": "Out",
       "tier": 1
      },
      {
@@ -505,10 +449,10 @@
       "tier": 3
      },
      {
-      "changed_on": "2026-12-12",
-      "detail": "Knee",
-      "name": "Jack Sawyer",
-      "position": "Linebacker",
+      "changed_on": "2026-12-15",
+      "detail": "Coach's Decision",
+      "name": "Eli Heidenreich",
+      "position": "Running Back",
       "status": "Out",
       "tier": 3
      }
@@ -517,11 +461,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Baltimore Ravens @ Pittsburgh Steelers",
    "weather": {
-    "gust_mph": 16.6,
-    "precip_pct": 2,
+    "gust_mph": 15.4,
+    "precip_pct": 4,
     "roofed": false,
-    "temp_f": 36.3,
-    "wind_mph": 9.3,
+    "temp_f": 41.7,
+    "wind_mph": 9.6,
     "windy": false
    }
   },
@@ -537,28 +481,12 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Shane Buechele",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Easton Kilty",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Wanya Morris",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
      },
      {
       "changed_on": "2026-11-22",
@@ -575,22 +503,38 @@
       "position": "Defensive End",
       "status": "Out",
       "tier": 3
+     },
+     {
+      "changed_on": "2026-12-10",
+      "detail": "Toe",
+      "name": "Micheal Clemons",
+      "position": "Defensive End",
+      "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Neck",
+      "name": "Sauce Gardner",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
      }
     ],
     "home": [
+     {
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "Cam Ward",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
      {
       "changed_on": "2026-12-11",
       "detail": "Biceps",
       "name": "Dan Moore Jr.",
       "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Garrett Dellinger",
-      "position": "Guard",
       "status": "Out",
       "tier": 2
      },
@@ -604,14 +548,6 @@
      },
      {
       "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Corey Thornton",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
       "detail": "Illness",
       "name": "Dorian Mausi",
       "position": "Linebacker",
@@ -619,10 +555,10 @@
       "tier": 3
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Jaylon Jones",
-      "position": "Cornerback",
+      "changed_on": "2026-12-11",
+      "detail": "Hamstring",
+      "name": "Truman Jones",
+      "position": "Defensive End",
       "status": "Out",
       "tier": 3
      }
@@ -631,12 +567,126 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Indianapolis Colts @ Tennessee Titans",
    "weather": {
-    "gust_mph": 17.7,
+    "gust_mph": 3.4,
     "precip_pct": 1,
     "roofed": false,
-    "temp_f": 42.4,
-    "wind_mph": 9.7,
+    "temp_f": 45.9,
+    "wind_mph": 4.0,
     "windy": false
+   }
+  },
+  "3f226ec5402c6ec4d84a59be80c2fa67": {
+   "injuries": {
+    "away": [
+     {
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "C.J. Stroud",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Groin",
+      "name": "Aireontae Ersery",
+      "position": "Offensive Tackle",
+      "status": "Out",
+      "tier": 2
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Finger",
+      "name": "Trent Brown",
+      "position": "Offensive Tackle",
+      "status": "Out",
+      "tier": 2
+     },
+     {
+      "changed_on": "2026-12-09",
+      "detail": "Foot",
+      "name": "David Montgomery",
+      "position": "Running Back",
+      "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Back",
+      "name": "Jake Hansen",
+      "position": "Linebacker",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Hip",
+      "name": "Kayshon Boutte",
+      "position": "Wide Receiver",
+      "status": "Out",
+      "tier": 3
+     }
+    ],
+    "home": [
+     {
+      "changed_on": "2026-12-15",
+      "detail": "",
+      "name": "Joe Milton III",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Shoulder",
+      "name": "Dallas Goedert",
+      "position": "Tight End",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Concussion",
+      "name": "Jeremiah Trotter Jr.",
+      "position": "Linebacker",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Ankle",
+      "name": "Jonathan Jones",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Hamstring",
+      "name": "Kelee Ringo",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Quadriceps",
+      "name": "Riq Woolen",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
+     }
+    ]
+   },
+   "kickoff": "2026-12-25T01:15:00Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "weather": {
+    "gust_mph": 44.3,
+    "precip_pct": 39,
+    "roofed": false,
+    "temp_f": 63.8,
+    "wind_mph": 20.2,
+    "windy": true
    }
   },
   "5931eee49f5f2656a5344e1388a68816": {
@@ -651,19 +701,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-12",
-      "detail": "",
-      "name": "Daniel Jones",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Jack Strand",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -689,15 +731,23 @@
       "position": "Wide Receiver",
       "status": "Out",
       "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Hamstring",
+      "name": "Billy Bowman Jr.",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
      }
     ],
     "home": [
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Athan Kaliakmanis",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -709,35 +759,35 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Esa Pole",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-09",
-      "detail": "Triceps",
-      "name": "Laremy Tunsil",
-      "position": "Offensive Tackle",
-      "status": "Injured Reserve",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Tanoa Togiai",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
-     },
-     {
       "changed_on": "2026-12-03",
       "detail": "Knee - Meniscus",
       "name": "Antonio Williams",
       "position": "Wide Receiver",
       "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Calf",
+      "name": "Charles Omenihu",
+      "position": "Defensive End",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Knee",
+      "name": "Dyami Brown",
+      "position": "Wide Receiver",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-12",
+      "detail": "Neck",
+      "name": "Luke McCaffrey",
+      "position": "Wide Receiver",
+      "status": "Injured Reserve",
       "tier": 3
      }
     ]
@@ -745,207 +795,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Atlanta Falcons @ Washington Commanders",
    "weather": {
-    "gust_mph": 30.4,
-    "precip_pct": 4,
+    "gust_mph": 8.9,
+    "precip_pct": 1,
     "roofed": false,
-    "temp_f": 38.6,
-    "wind_mph": 13.1,
-    "windy": false
-   }
-  },
-  "6174916c7e2df8d1b80a88cfbd259d44": {
-   "injuries": {
-    "away": [
-     {
-      "changed_on": "2026-12-10",
-      "detail": "Shoulder",
-      "name": "Matthew Stafford",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Ty Simpson",
-      "position": "Quarterback",
-      "status": "Out",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Keagen Trost",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Brennan Presley",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-07",
-      "detail": "Hamstring",
-      "name": "Davante Adams",
-      "position": "Wide Receiver",
-      "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Desjuan Johnson",
-      "position": "Defensive End",
-      "status": "Out",
-      "tier": 3
-     }
-    ],
-    "home": [
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Kurtis Rourke",
-      "position": "Quarterback",
-      "status": "Out",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Ankle",
-      "name": "Mac Jones",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Enrique Cruz Jr.",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Brandin Cooks",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-10",
-      "detail": "Ankle",
-      "name": "De'Zhaun Stribling",
-      "position": "Wide Receiver",
-      "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Ephesians Prysock",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     }
-    ]
-   },
-   "kickoff": "2026-12-13T21:28:00Z",
-   "matchup": "Los Angeles Rams @ San Francisco 49ers",
-   "weather": {
-    "gust_mph": 9.4,
-    "precip_pct": 0,
-    "roofed": false,
-    "temp_f": 56.7,
-    "wind_mph": 6.9,
-    "windy": false
-   }
-  },
-  "690e2ee2ed5f0875f7cbaecdc51373f5": {
-   "injuries": {
-    "away": [
-     {
-      "changed_on": "2026-11-30",
-      "detail": "Coach's Decision",
-      "name": "Drew Allar",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-07",
-      "detail": "",
-      "name": "Mason Rudolph",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-12",
-      "detail": "Ankle",
-      "name": "Mason McCormick",
-      "position": "Guard",
-      "status": "Injured Reserve",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-12",
-      "detail": "Quadriceps",
-      "name": "Brandin Echols",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-10",
-      "detail": "Knee - ACL",
-      "name": "Donte Kent",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-12",
-      "detail": "Knee",
-      "name": "Jack Sawyer",
-      "position": "Linebacker",
-      "status": "Out",
-      "tier": 3
-     }
-    ],
-    "home": [
-     {
-      "changed_on": "2026-12-08",
-      "detail": "Neck",
-      "name": "Matt Dickerson",
-      "position": "Defensive End",
-      "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-12",
-      "detail": "Shoulder - AC Joint",
-      "name": "Parker Washington",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     }
-    ]
-   },
-   "kickoff": "2026-12-15T01:15:00Z",
-   "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "weather": {
-    "gust_mph": 7.4,
-    "precip_pct": 85,
-    "roofed": false,
-    "temp_f": 65.0,
-    "wind_mph": 3.8,
+    "temp_f": 45.8,
+    "wind_mph": 2.8,
     "windy": false
    }
   },
@@ -978,7 +832,7 @@
      },
      {
       "changed_on": "2026-12-06",
-      "detail": "Knee",
+      "detail": "Knee - MCL",
       "name": "Jake Ferguson",
       "position": "Tight End",
       "status": "Out",
@@ -1011,28 +865,20 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Ty Simpson",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Keagen Trost",
+      "changed_on": "2026-12-15",
+      "detail": "Triceps",
+      "name": "Warren McClendon Jr.",
       "position": "Offensive Tackle",
       "status": "Out",
       "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Brennan Presley",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
      },
      {
       "changed_on": "2026-12-07",
@@ -1044,9 +890,17 @@
      },
      {
       "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Desjuan Johnson",
-      "position": "Defensive End",
+      "detail": "Hamstring",
+      "name": "Josh Wallace",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Knee - MCL",
+      "name": "Omar Speights",
+      "position": "Linebacker",
       "status": "Out",
       "tier": 3
      }
@@ -1070,11 +924,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Case Keenum",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -1086,16 +940,16 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Jordan McFadden",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
+      "changed_on": "2026-12-15",
+      "detail": "Ankle",
+      "name": "Cam Lewis",
+      "position": "Cornerback",
+      "status": "Doubtful",
+      "tier": 3
      },
      {
       "changed_on": "2026-11-30",
-      "detail": "Knee",
+      "detail": "Knee - MCL",
       "name": "Colston Loveland",
       "position": "Tight End",
       "status": "Out",
@@ -1120,6 +974,14 @@
       "tier": 1
      },
      {
+      "changed_on": "2026-12-15",
+      "detail": "Forearm",
+      "name": "Dee Alford",
+      "position": "Cornerback",
+      "status": "Out",
+      "tier": 3
+     },
+     {
       "changed_on": "2026-12-11",
       "detail": "Knee",
       "name": "Greg Rousseau",
@@ -1140,11 +1002,11 @@
    "kickoff": "2026-12-20T01:20:00Z",
    "matchup": "Chicago Bears @ Buffalo Bills",
    "weather": {
-    "gust_mph": 18.6,
-    "precip_pct": 10,
+    "gust_mph": 7.4,
+    "precip_pct": 8,
     "roofed": false,
-    "temp_f": 34.1,
-    "wind_mph": 7.1,
+    "temp_f": 29.1,
+    "wind_mph": 4.7,
     "windy": false
    }
   },
@@ -1152,36 +1014,28 @@
    "injuries": {
     "away": [
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Kurtis Rourke",
-      "position": "Quarterback",
-      "status": "Out",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Ankle",
-      "name": "Mac Jones",
+      "changed_on": "2026-12-15",
+      "detail": "Personal",
+      "name": "Brock Purdy",
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
-      "name": "Enrique Cruz Jr.",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
+      "name": "Kurtis Rourke",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Brandin Cooks",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
+      "changed_on": "2026-12-15",
+      "detail": "Ankle",
+      "name": "Mac Jones",
+      "position": "Quarterback",
+      "status": "Questionable",
+      "tier": 1
      },
      {
       "changed_on": "2026-12-10",
@@ -1190,23 +1044,15 @@
       "position": "Wide Receiver",
       "status": "Injured Reserve",
       "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Ephesians Prysock",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
      }
     ],
     "home": [
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Jake Browning",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -1218,34 +1064,34 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Alex Harkey",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-06",
-      "detail": "Hamstring",
-      "name": "Brenen Thompson",
-      "position": "Wide Receiver",
-      "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Bud Dupree",
-      "position": "Linebacker",
-      "status": "Out",
-      "tier": 3
-     },
-     {
       "changed_on": "2026-12-11",
       "detail": "Knee",
       "name": "Daiyan Henley",
       "position": "Linebacker",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Undisclosed",
+      "name": "Denzel Perryman",
+      "position": "Linebacker",
+      "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Knee - MCL",
+      "name": "Kimani Vidal",
+      "position": "Running Back",
+      "status": "Out",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-13",
+      "detail": "Back",
+      "name": "Tre' Harris",
+      "position": "Wide Receiver",
       "status": "Out",
       "tier": 3
      }
@@ -1285,26 +1131,26 @@
       "tier": 2
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Christian Haynes",
-      "position": "Guard",
-      "status": "Out",
+      "changed_on": "2026-12-15",
+      "detail": "Elbow",
+      "name": "Chukwuebuka Godrick",
+      "position": "Offensive Tackle",
+      "status": "Injured Reserve",
       "tier": 2
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Shoulder",
+      "name": "Chris Johnson",
+      "position": "Cornerback",
+      "status": "Injured Reserve",
+      "tier": 3
      },
      {
       "changed_on": "2026-12-12",
       "detail": "Quadriceps",
       "name": "Jared Wayne",
       "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Marcellas Dial Jr.",
-      "position": "Cornerback",
       "status": "Out",
       "tier": 3
      }
@@ -1319,10 +1165,34 @@
       "tier": 1
      },
      {
+      "changed_on": "2026-12-15",
+      "detail": "Elbow",
+      "name": "Aaron Banks",
+      "position": "Guard",
+      "status": "Out",
+      "tier": 2
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Ankle",
+      "name": "Brandon Cisse",
+      "position": "Cornerback",
+      "status": "Doubtful",
+      "tier": 3
+     },
+     {
       "changed_on": "2026-12-10",
       "detail": "Calf",
       "name": "Collin Oliver",
       "position": "Defensive End",
+      "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Concussion",
+      "name": "Josh Whyle",
+      "position": "Tight End",
       "status": "Injured Reserve",
       "tier": 3
      },
@@ -1339,11 +1209,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Miami Dolphins @ Green Bay Packers",
    "weather": {
-    "gust_mph": 9.4,
-    "precip_pct": 1,
+    "gust_mph": 16.6,
+    "precip_pct": 14,
     "roofed": false,
-    "temp_f": 28.4,
-    "wind_mph": 6.9,
+    "temp_f": 37.3,
+    "wind_mph": 12.0,
     "windy": false
    }
   },
@@ -1367,20 +1237,12 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Sam Ehlinger",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Kage Casey",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
      },
      {
       "changed_on": "2026-11-27",
@@ -1388,14 +1250,6 @@
       "name": "Caleb Lohner",
       "position": "Tight End",
       "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Dallen Bentley",
-      "position": "Tight End",
-      "status": "Out",
       "tier": 3
      }
     ],
@@ -1409,42 +1263,10 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-11-29",
-      "detail": "Achilles",
-      "name": "Jackson Powers-Johnson",
-      "position": "Guard",
-      "status": "Injured Reserve",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Carter Runyon",
-      "position": "Tight End",
-      "status": "Out",
-      "tier": 3
-     },
-     {
       "changed_on": "2026-12-11",
       "detail": "Hamstring",
       "name": "Darrell Luter Jr.",
       "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Dont'e Thornton Jr.",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Malik Benson",
-      "position": "Wide Receiver",
       "status": "Out",
       "tier": 3
      }
@@ -1484,54 +1306,30 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-11",
-      "detail": "Coach's Decision",
-      "name": "Marcus Bryant",
+      "changed_on": "2026-12-15",
+      "detail": "Knee",
+      "name": "Caleb Lomu",
       "position": "Offensive Tackle",
-      "status": "Out",
+      "status": "Doubtful",
       "tier": 2
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Coach's Decision",
-      "name": "Channing Canada",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Coach's Decision",
-      "name": "Kyle Williams",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
      }
     ],
     "home": [
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Garrett Nussmeier",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Diego Pounds",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Kahlil Benson",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
+      "changed_on": "2026-12-15",
+      "detail": "Hamstring",
+      "name": "Patrick Mahomes",
+      "position": "Quarterback",
+      "status": "Questionable",
+      "tier": 1
      },
      {
       "changed_on": "2026-12-09",
@@ -1548,26 +1346,18 @@
       "position": "Wide Receiver",
       "status": "Injured Reserve",
       "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Tyreke Smith",
-      "position": "Defensive End",
-      "status": "Out",
-      "tier": 3
      }
     ]
    },
    "kickoff": "2026-12-22T01:15:00Z",
    "matchup": "New England Patriots @ Kansas City Chiefs",
    "weather": {
-    "gust_mph": 14.5,
+    "gust_mph": 50.1,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 45.6,
-    "wind_mph": 1.6,
-    "windy": false
+    "temp_f": 55.5,
+    "wind_mph": 19.3,
+    "windy": true
    }
   },
   "b34897a0368d570291d44e176c0c2331": {
@@ -1580,6 +1370,14 @@
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
+     },
+     {
+      "changed_on": "2026-12-15",
+      "detail": "Knee",
+      "name": "Blake Miller",
+      "position": "Offensive Tackle",
+      "status": "Out",
+      "tier": 2
      },
      {
       "changed_on": "2026-12-12",
@@ -1612,23 +1410,15 @@
       "position": "Cornerback",
       "status": "Out",
       "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Ankle",
-      "name": "Jahmyr Gibbs",
-      "position": "Running Back",
-      "status": "Out",
-      "tier": 3
      }
     ],
     "home": [
      {
-      "changed_on": "2026-12-11",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Carson Wentz",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -1640,11 +1430,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-11",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Max Brosmer",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -1679,72 +1469,6 @@
     "roofed": true
    }
   },
-  "c4877c048defcb80e0ab37c0688f37f6": {
-   "injuries": {
-    "away": [
-     {
-      "changed_on": "2026-11-16",
-      "detail": "",
-      "name": "Josh Allen",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Knee",
-      "name": "Greg Rousseau",
-      "position": "Linebacker",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-03",
-      "detail": "Hamstring",
-      "name": "Joshua Palmer",
-      "position": "Wide Receiver",
-      "status": "Injured Reserve",
-      "tier": 3
-     }
-    ],
-    "home": [
-     {
-      "changed_on": "2026-12-07",
-      "detail": "Back",
-      "name": "Jordan Love",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-10",
-      "detail": "Calf",
-      "name": "Collin Oliver",
-      "position": "Defensive End",
-      "status": "Injured Reserve",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Ribs",
-      "name": "Skyy Moore",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     }
-    ]
-   },
-   "kickoff": "2026-12-14T01:20:00Z",
-   "matchup": "Buffalo Bills @ Green Bay Packers",
-   "weather": {
-    "gust_mph": 15.0,
-    "precip_pct": 0,
-    "roofed": false,
-    "temp_f": 30.9,
-    "wind_mph": 6.2,
-    "windy": false
-   }
-  },
   "d8cd12e7684fa2aa39f5b188ef6e62e0": {
    "injuries": {
     "away": [
@@ -1771,30 +1495,6 @@
       "position": "Offensive Lineman",
       "status": "Out",
       "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Jarvis Brownlee Jr.",
-      "position": "Cornerback",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Jelani Woods",
-      "position": "Tight End",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Tim Patrick",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
      }
     ],
     "home": [
@@ -1874,25 +1574,9 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Asim Richards",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
       "changed_on": "2026-12-10",
       "detail": "Knee",
       "name": "Barion Brown",
-      "position": "Wide Receiver",
-      "status": "Out",
-      "tier": 3
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Bryce Lance",
       "position": "Wide Receiver",
       "status": "Out",
       "tier": 3
@@ -1903,6 +1587,14 @@
       "name": "CJ Donaldson",
       "position": "Running Back",
       "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-11",
+      "detail": "Shin",
+      "name": "Martin Emerson Jr.",
+      "position": "Cornerback",
+      "status": "Out",
       "tier": 3
      }
     ],
@@ -1916,11 +1608,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-13",
+      "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Easton Stick",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Active",
       "tier": 1
      },
      {
@@ -1952,130 +1644,16 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "New Orleans Saints @ Tampa Bay Buccaneers",
    "weather": {
-    "gust_mph": 19.2,
-    "precip_pct": 17,
+    "gust_mph": 35.3,
+    "precip_pct": 13,
     "roofed": false,
-    "temp_f": 58.5,
-    "wind_mph": 14.0,
-    "windy": false
-   }
-  },
-  "f5ab9d8455daf9e2a6c4c443fe0cd19f": {
-   "injuries": {
-    "away": [
-     {
-      "changed_on": "2026-12-07",
-      "detail": "Hip",
-      "name": "J.J. McCarthy",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-05",
-      "detail": "Hamstring",
-      "name": "Jameis Winston",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Knee - Meniscus",
-      "name": "Jaxson Dart",
-      "position": "Quarterback",
-      "status": "Injured Reserve",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Aaron Stinnie",
-      "position": "Guard",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "J.C. Davis",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Neck",
-      "name": "Chauncey Golston",
-      "position": "Defensive End",
-      "status": "Injured Reserve",
-      "tier": 3
-     }
-    ],
-    "home": [
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Nick Mullens",
-      "position": "Quarterback",
-      "status": "Out",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-11-26",
-      "detail": "Quadriceps",
-      "name": "Sam Darnold",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-11",
-      "detail": "Ankle",
-      "name": "Abraham Lucas",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-09",
-      "detail": "Knee",
-      "name": "Anthony Bradford",
-      "position": "Guard",
-      "status": "Injured Reserve",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-13",
-      "detail": "Coach's Decision",
-      "name": "Chase Lundt",
-      "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-09",
-      "detail": "Knee - ACL",
-      "name": "Jadarian Price",
-      "position": "Running Back",
-      "status": "Injured Reserve",
-      "tier": 3
-     }
-    ]
-   },
-   "kickoff": "2026-12-13T21:25:00Z",
-   "matchup": "New York Giants @ Seattle Seahawks",
-   "weather": {
-    "gust_mph": 8.1,
-    "precip_pct": 40,
-    "roofed": false,
-    "temp_f": 45.2,
-    "wind_mph": 5.0,
-    "windy": false
+    "temp_f": 56.7,
+    "wind_mph": 17.9,
+    "windy": true
    }
   }
  },
- "generated_at": "2026-12-13T21:23:05+00:00",
+ "generated_at": "2026-12-15T01:25:44+00:00",
  "horizon_days": 10,
  "wind_flag_mph": 15
 }
