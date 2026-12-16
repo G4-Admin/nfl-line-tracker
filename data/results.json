@@ -979,6 +979,16 @@
   "recorded_at": "2026-09-21T17:00:02+00:00",
   "week": 2
  },
+ "690e2ee2ed5f0875f7cbaecdc51373f5": {
+  "away_score": 9,
+  "away_team": "Pittsburgh Steelers",
+  "closing_consensus": -6.5,
+  "home_margin": 18,
+  "home_score": 27,
+  "home_team": "Jacksonville Jaguars",
+  "recorded_at": "2026-12-16T02:14:01+00:00",
+  "week": 14
+ },
  "69a1dbe9de3d3212c3a7a55be5d204ab": {
   "away_score": 27,
   "away_team": "Washington Commanders",
