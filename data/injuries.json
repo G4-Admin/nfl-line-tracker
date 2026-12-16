@@ -795,8 +795,8 @@
   "last_seen": "2026-12-16",
   "name": "Brian Robinson Jr.",
   "position": "Running Back",
-  "status": "Injured Reserve",
-  "status_changed_on": "2026-12-09",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Atlanta Falcons"
  },
  "Atlanta Falcons|C.J. Henderson": {
@@ -1212,11 +1212,11 @@
  "Atlanta Falcons|Olamide Zaccheaus": {
   "detail": "Shoulder",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-16",
   "name": "Olamide Zaccheaus",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-13",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Atlanta Falcons"
  },
  "Atlanta Falcons|Robert Longerbeam": {
@@ -3345,8 +3345,8 @@
   "last_seen": "2026-12-16",
   "name": "Josh Blackwell",
   "position": "Cornerback",
-  "status": "Injured Reserve",
-  "status_changed_on": "2026-12-11",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Chicago Bears"
  },
  "Chicago Bears|Kalif Raymond": {
@@ -3582,11 +3582,11 @@
  "Chicago Bears|Zavion Thomas": {
   "detail": "Ankle",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-16",
   "name": "Zavion Thomas",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-13",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Chicago Bears"
  },
  "Cincinnati Bengals|Andrei Iosivas": {
@@ -6492,11 +6492,11 @@
  "Green Bay Packers|Kaleb Johnson": {
   "detail": "Coach's Decision",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Kaleb Johnson",
   "position": "Running Back",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Green Bay Packers"
  },
  "Green Bay Packers|Karl Brooks": {
@@ -6545,8 +6545,8 @@
   "last_seen": "2026-12-16",
   "name": "Lukas Van Ness",
   "position": "Defensive End",
-  "status": "Active",
-  "status_changed_on": "2026-12-11",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Green Bay Packers"
  },
  "Green Bay Packers|Luke Musgrave": {
@@ -6775,7 +6775,7 @@
   "last_seen": "2026-12-16",
   "name": "Blake Fisher",
   "position": "Offensive Tackle",
-  "status": "Out",
+  "status": "Injured Reserve",
   "status_changed_on": "2026-12-16",
   "team": "Houston Texans"
  },
@@ -6925,8 +6925,8 @@
   "last_seen": "2026-12-16",
   "name": "David Montgomery",
   "position": "Running Back",
-  "status": "Injured Reserve",
-  "status_changed_on": "2026-12-09",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Houston Texans"
  },
  "Houston Texans|Davis Mills": {
@@ -6955,7 +6955,7 @@
   "last_seen": "2026-12-16",
   "name": "Emari Demercado",
   "position": "Running Back",
-  "status": "Cleared",
+  "status": "Active",
   "status_changed_on": "2026-12-16",
   "team": "Houston Texans"
  },
@@ -7875,8 +7875,8 @@
   "last_seen": "2026-12-16",
   "name": "Sauce Gardner",
   "position": "Cornerback",
-  "status": "Out",
-  "status_changed_on": "2026-12-15",
+  "status": "Injured Reserve",
+  "status_changed_on": "2026-12-16",
   "team": "Indianapolis Colts"
  },
  "Indianapolis Colts|Seth McGowan": {
@@ -8195,8 +8195,8 @@
   "last_seen": "2026-12-16",
   "name": "Dennis Gardeck",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-13",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Jacksonville Jaguars"
  },
  "Jacksonville Jaguars|Emmanuel Pregnon": {
@@ -8395,7 +8395,7 @@
   "last_seen": "2026-12-16",
   "name": "LeQuint Allen Jr.",
   "position": "Running Back",
-  "status": "Cleared",
+  "status": "Active",
   "status_changed_on": "2026-12-16",
   "team": "Jacksonville Jaguars"
  },
@@ -8465,8 +8465,8 @@
   "last_seen": "2026-12-16",
   "name": "Quintin Morris",
   "position": "Tight End",
-  "status": "Active",
-  "status_changed_on": "2026-12-13",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Jacksonville Jaguars"
  },
  "Jacksonville Jaguars|Rayuan Lane III": {
@@ -8515,7 +8515,7 @@
   "last_seen": "2026-12-16",
   "name": "Tanner Koziol",
   "position": "Tight End",
-  "status": "Cleared",
+  "status": "Active",
   "status_changed_on": "2026-12-16",
   "team": "Jacksonville Jaguars"
  },
@@ -8782,11 +8782,11 @@
  "Kansas City Chiefs|Jake Briningstool": {
   "detail": "",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-12-16",
   "name": "Jake Briningstool",
   "position": "Tight End",
-  "status": "Cleared",
-  "status_changed_on": "2026-11-27",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Kansas City Chiefs"
  },
  "Kansas City Chiefs|Jalen Royals": {
@@ -9085,8 +9085,8 @@
   "last_seen": "2026-12-16",
   "name": "Tyquan Thornton",
   "position": "Wide Receiver",
-  "status": "Injured Reserve",
-  "status_changed_on": "2026-12-07",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Kansas City Chiefs"
  },
  "Kansas City Chiefs|Tyreke Smith": {
@@ -9912,11 +9912,11 @@
  "Los Angeles Chargers|KeAndre Lambert-Smith": {
   "detail": "Hamstring",
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-16",
   "name": "KeAndre Lambert-Smith",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-07",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Los Angeles Chargers"
  },
  "Los Angeles Chargers|Keaton Mitchell": {
@@ -10075,8 +10075,8 @@
   "last_seen": "2026-12-16",
   "name": "Teair Tart",
   "position": "Defensive Tackle",
-  "status": "Active",
-  "status_changed_on": "2026-12-11",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Los Angeles Chargers"
  },
  "Los Angeles Chargers|Theo Wease Jr.": {
@@ -10252,11 +10252,11 @@
  "Los Angeles Rams|CJ Daniels": {
   "detail": "Coach's Decision",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "CJ Daniels",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Los Angeles Rams"
  },
  "Los Angeles Rams|Cam Lampkin": {
@@ -10295,8 +10295,8 @@
   "last_seen": "2026-12-16",
   "name": "Darryl Peterson III",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-07",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Los Angeles Rams"
  },
  "Los Angeles Rams|Davante Adams": {
@@ -10495,8 +10495,8 @@
   "last_seen": "2026-12-16",
   "name": "Kamren Kinchens",
   "position": "Safety",
-  "status": "Active",
-  "status_changed_on": "2026-12-05",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Los Angeles Rams"
  },
  "Los Angeles Rams|Keagen Trost": {
@@ -10722,11 +10722,11 @@
  "Los Angeles Rams|Xavier Smith": {
   "detail": "",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Xavier Smith",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Los Angeles Rams"
  },
  "Miami Dolphins|Aaron Brewer": {
@@ -10945,8 +10945,8 @@
   "last_seen": "2026-12-16",
   "name": "Jacob Rodriguez",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-05",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Miami Dolphins"
  },
  "Miami Dolphins|Jalen Reagor": {
@@ -11062,11 +11062,11 @@
  "Miami Dolphins|Justin Joly": {
   "detail": "Coach's Decision",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Justin Joly",
   "position": "Tight End",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Miami Dolphins"
  },
  "Miami Dolphins|Kadyn Proctor": {
@@ -11185,7 +11185,7 @@
   "last_seen": "2026-12-16",
   "name": "Ollie Gordon II",
   "position": "Running Back",
-  "status": "Doubtful",
+  "status": "Questionable",
   "status_changed_on": "2026-12-16",
   "team": "Miami Dolphins"
  },
@@ -13685,7 +13685,7 @@
   "last_seen": "2026-12-16",
   "name": "Andrew Beck",
   "position": "Fullback",
-  "status": "Active",
+  "status": "Cleared",
   "status_changed_on": "2026-12-16",
   "team": "New York Jets"
  },
@@ -14009,6 +14009,16 @@
   "status_changed_on": "2026-12-13",
   "team": "New York Jets"
  },
+ "New York Jets|Malik McClain": {
+  "detail": "",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "name": "Malik McClain",
+  "position": "Wide Receiver",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
+  "team": "New York Jets"
+ },
  "New York Jets|Mason Taylor": {
   "detail": "Back",
   "first_seen": "2026-10-01",
@@ -14235,8 +14245,8 @@
   "last_seen": "2026-12-16",
   "name": "Byron Young",
   "position": "Defensive Tackle",
-  "status": "Active",
-  "status_changed_on": "2026-12-11",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Philadelphia Eagles"
  },
  "Philadelphia Eagles|Cam Jurgens": {
@@ -14392,11 +14402,11 @@
  "Philadelphia Eagles|Elijah Moore": {
   "detail": "",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Elijah Moore",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Philadelphia Eagles"
  },
  "Philadelphia Eagles|Fred Johnson": {
@@ -14552,11 +14562,11 @@
  "Philadelphia Eagles|Johnny Mundt": {
   "detail": "",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Johnny Mundt",
   "position": "Tight End",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Philadelphia Eagles"
  },
  "Philadelphia Eagles|Jonathan Greenard": {
@@ -14615,8 +14625,8 @@
   "last_seen": "2026-12-16",
   "name": "Kenny Moore II",
   "position": "Cornerback",
-  "status": "Active",
-  "status_changed_on": "2026-12-13",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Philadelphia Eagles"
  },
  "Philadelphia Eagles|Landon Dickerson": {
@@ -15375,8 +15385,8 @@
   "last_seen": "2026-12-16",
   "name": "Brandin Cooks",
   "position": "Wide Receiver",
-  "status": "Active",
-  "status_changed_on": "2026-12-15",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Brandon Aiyuk": {
@@ -15492,11 +15502,11 @@
  "San Francisco 49ers|Demarcus Robinson": {
   "detail": "Ankle",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Demarcus Robinson",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Deommodore Lenoir": {
@@ -15565,8 +15575,8 @@
   "last_seen": "2026-12-16",
   "name": "Fred Warner",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-10",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Garret Wallow": {
@@ -15665,28 +15675,28 @@
   "last_seen": "2026-12-16",
   "name": "Ji'Ayir Brown",
   "position": "Safety",
-  "status": "Active",
-  "status_changed_on": "2026-12-05",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Jordan James": {
   "detail": "Calf",
   "first_seen": "2026-10-05",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Jordan James",
   "position": "Running Back",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Jordan Watkins": {
   "detail": "Groin",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Jordan Watkins",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Kaelon Black": {
@@ -15745,8 +15755,8 @@
   "last_seen": "2026-12-16",
   "name": "Kurtis Rourke",
   "position": "Quarterback",
-  "status": "Active",
-  "status_changed_on": "2026-12-15",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Kyle Juszczyk": {
@@ -15762,11 +15772,11 @@
  "San Francisco 49ers|Luke Farrell": {
   "detail": "",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Luke Farrell",
   "position": "Tight End",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "San Francisco 49ers"
  },
  "San Francisco 49ers|Luke Gifford": {
@@ -16232,11 +16242,11 @@
  "Seattle Seahawks|Jalen Milroe": {
   "detail": "Illness",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-16",
   "name": "Jalen Milroe",
   "position": "Quarterback",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-08",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Seattle Seahawks"
  },
  "Seattle Seahawks|Jarran Reed": {
@@ -16475,8 +16485,8 @@
   "last_seen": "2026-12-16",
   "name": "Uchenna Nwosu",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-06",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Seattle Seahawks"
  },
  "Seattle Seahawks|Velus Jones Jr.": {
@@ -16580,13 +16590,13 @@
   "team": "Tampa Bay Buccaneers"
  },
  "Tampa Bay Buccaneers|Bucky Irving": {
-  "detail": "Illness",
+  "detail": "Ankle",
   "first_seen": "2026-10-01",
   "last_seen": "2026-12-16",
   "name": "Bucky Irving",
   "position": "Running Back",
-  "status": "Active",
-  "status_changed_on": "2026-12-02",
+  "status": "Questionable",
+  "status_changed_on": "2026-12-16",
   "team": "Tampa Bay Buccaneers"
  },
  "Tampa Bay Buccaneers|Cade Otton": {
@@ -16822,11 +16832,11 @@
  "Tampa Bay Buccaneers|Kameron Johnson": {
   "detail": "",
   "first_seen": "2026-11-12",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-16",
   "name": "Kameron Johnson",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-11-24",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Tampa Bay Buccaneers"
  },
  "Tampa Bay Buccaneers|Keionte Scott": {
@@ -16845,8 +16855,8 @@
   "last_seen": "2026-12-16",
   "name": "Kenny Gainwell",
   "position": "Running Back",
-  "status": "Injured Reserve",
-  "status_changed_on": "2026-12-03",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Tampa Bay Buccaneers"
  },
  "Tampa Bay Buccaneers|Ko Kieft": {
@@ -17025,8 +17035,8 @@
   "last_seen": "2026-12-16",
   "name": "Anthony Hill Jr.",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-03",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Tennessee Titans"
  },
  "Tennessee Titans|Atonio Mafi": {
@@ -17052,11 +17062,11 @@
  "Tennessee Titans|Calvin Ridley": {
   "detail": "Hip",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Calvin Ridley",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Tennessee Titans"
  },
  "Tennessee Titans|Cam Ward": {
@@ -17085,8 +17095,8 @@
   "last_seen": "2026-12-16",
   "name": "Cedric Gray",
   "position": "Linebacker",
-  "status": "Active",
-  "status_changed_on": "2026-12-10",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Tennessee Titans"
  },
  "Tennessee Titans|Chandler Zavala": {
@@ -17502,11 +17512,11 @@
  "Tennessee Titans|Nicholas Singleton": {
   "detail": "Coach's Decision",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Nicholas Singleton",
   "position": "Running Back",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Tennessee Titans"
  },
  "Tennessee Titans|Peter Skoronski": {
@@ -17692,11 +17702,11 @@
  "Washington Commanders|Ben Sinnott": {
   "detail": "Ribs",
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Ben Sinnott",
   "position": "Tight End",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Washington Commanders"
  },
  "Washington Commanders|Brandon Aiyuk": {
@@ -17705,8 +17715,8 @@
   "last_seen": "2026-12-16",
   "name": "Brandon Aiyuk",
   "position": "Wide Receiver",
-  "status": "Active",
-  "status_changed_on": "2026-12-12",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Washington Commanders"
  },
  "Washington Commanders|Charles Omenihu": {
@@ -17915,8 +17925,8 @@
   "last_seen": "2026-12-16",
   "name": "Jeremy Reaves",
   "position": "Safety",
-  "status": "Active",
-  "status_changed_on": "2026-12-10",
+  "status": "Cleared",
+  "status_changed_on": "2026-12-16",
   "team": "Washington Commanders"
  },
  "Washington Commanders|John Bates": {
@@ -18212,11 +18222,11 @@
  "Washington Commanders|Van Jefferson": {
   "detail": "",
   "first_seen": "2026-10-11",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "name": "Van Jefferson",
   "position": "Wide Receiver",
-  "status": "Cleared",
-  "status_changed_on": "2026-12-15",
+  "status": "Active",
+  "status_changed_on": "2026-12-16",
   "team": "Washington Commanders"
  }
 }

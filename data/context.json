@@ -58,11 +58,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Cincinnati Bengals @ Carolina Panthers",
    "weather": {
-    "gust_mph": 7.2,
-    "precip_pct": 1,
+    "gust_mph": 7.8,
+    "precip_pct": 0,
     "roofed": false,
-    "temp_f": 50.2,
-    "wind_mph": 4.8,
+    "temp_f": 50.5,
+    "wind_mph": 5.2,
     "windy": false
    }
   },
@@ -133,16 +133,24 @@
    "matchup": "Buffalo Bills @ Denver Broncos",
    "weather": {
     "gust_mph": 3.6,
-    "precip_pct": 1,
+    "precip_pct": 2,
     "roofed": false,
-    "temp_f": 35.2,
-    "wind_mph": 3.1,
+    "temp_f": 30.6,
+    "wind_mph": 4.1,
     "windy": false
    }
   },
   "171aba127aaad3dcbe32a02fc194eb32": {
    "injuries": {
     "away": [
+     {
+      "changed_on": "2026-12-16",
+      "detail": "Illness",
+      "name": "Jalen Milroe",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
      {
       "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
@@ -206,11 +214,11 @@
    "kickoff": "2026-12-19T22:00:00Z",
    "matchup": "Seattle Seahawks @ Philadelphia Eagles",
    "weather": {
-    "gust_mph": 7.4,
+    "gust_mph": 5.8,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 40.5,
-    "wind_mph": 4.8,
+    "temp_f": 41.1,
+    "wind_mph": 3.0,
     "windy": false
    }
   },
@@ -264,11 +272,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Cleveland Browns @ New York Giants",
    "weather": {
-    "gust_mph": 11.4,
-    "precip_pct": 2,
+    "gust_mph": 15.0,
+    "precip_pct": 1,
     "roofed": false,
-    "temp_f": 43.5,
-    "wind_mph": 7.5,
+    "temp_f": 44.2,
+    "wind_mph": 9.7,
     "windy": false
    }
   },
@@ -370,11 +378,11 @@
    "kickoff": "2026-12-25T18:00:00Z",
    "matchup": "Green Bay Packers @ Chicago Bears",
    "weather": {
-    "gust_mph": 28.0,
+    "gust_mph": 36.0,
     "precip_pct": 3,
     "roofed": false,
-    "temp_f": 23.8,
-    "wind_mph": 17.5,
+    "temp_f": 25.3,
+    "wind_mph": 17.6,
     "windy": true
    }
   },
@@ -412,16 +420,8 @@
       "detail": "Hamstring",
       "name": "Blake Fisher",
       "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-09",
-      "detail": "Foot",
-      "name": "David Montgomery",
-      "position": "Running Back",
       "status": "Injured Reserve",
-      "tier": 3
+      "tier": 2
      }
     ]
    },
@@ -497,11 +497,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Baltimore Ravens @ Pittsburgh Steelers",
    "weather": {
-    "gust_mph": 29.3,
-    "precip_pct": 4,
+    "gust_mph": 20.6,
+    "precip_pct": 6,
     "roofed": false,
     "temp_f": 41.2,
-    "wind_mph": 11.0,
+    "wind_mph": 10.3,
     "windy": false
    }
   },
@@ -541,11 +541,11 @@
       "tier": 3
      },
      {
-      "changed_on": "2026-12-15",
+      "changed_on": "2026-12-16",
       "detail": "Neck",
       "name": "Sauce Gardner",
       "position": "Cornerback",
-      "status": "Out",
+      "status": "Injured Reserve",
       "tier": 3
      }
     ],
@@ -571,11 +571,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Indianapolis Colts @ Tennessee Titans",
    "weather": {
-    "gust_mph": 13.6,
+    "gust_mph": 10.7,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 51.0,
-    "wind_mph": 7.5,
+    "temp_f": 50.8,
+    "wind_mph": 5.5,
     "windy": false
    }
   },
@@ -595,16 +595,8 @@
       "detail": "Hamstring",
       "name": "Blake Fisher",
       "position": "Offensive Tackle",
-      "status": "Out",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-09",
-      "detail": "Foot",
-      "name": "David Montgomery",
-      "position": "Running Back",
       "status": "Injured Reserve",
-      "tier": 3
+      "tier": 2
      }
     ],
     "home": [
@@ -637,12 +629,12 @@
    "kickoff": "2026-12-25T01:15:00Z",
    "matchup": "Houston Texans @ Philadelphia Eagles",
    "weather": {
-    "gust_mph": 37.6,
-    "precip_pct": 54,
+    "gust_mph": 31.1,
+    "precip_pct": 47,
     "roofed": false,
-    "temp_f": 65.2,
-    "wind_mph": 15.0,
-    "windy": true
+    "temp_f": 50.9,
+    "wind_mph": 13.4,
+    "windy": false
    }
   },
   "5931eee49f5f2656a5344e1388a68816": {
@@ -671,14 +663,6 @@
       "position": "Quarterback",
       "status": "Injured Reserve",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-09",
-      "detail": "Hamstring",
-      "name": "Brian Robinson Jr.",
-      "position": "Running Back",
-      "status": "Injured Reserve",
-      "tier": 3
      }
     ],
     "home": [
@@ -719,11 +703,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Atlanta Falcons @ Washington Commanders",
    "weather": {
-    "gust_mph": 10.7,
-    "precip_pct": 1,
+    "gust_mph": 16.1,
+    "precip_pct": 0,
     "roofed": false,
-    "temp_f": 44.9,
-    "wind_mph": 6.0,
+    "temp_f": 46.1,
+    "wind_mph": 8.6,
     "windy": false
    }
   },
@@ -895,10 +879,10 @@
    "matchup": "Chicago Bears @ Buffalo Bills",
    "weather": {
     "gust_mph": 19.9,
-    "precip_pct": 7,
+    "precip_pct": 9,
     "roofed": false,
-    "temp_f": 30.5,
-    "wind_mph": 9.2,
+    "temp_f": 30.9,
+    "wind_mph": 8.5,
     "windy": false
    }
   },
@@ -909,14 +893,6 @@
       "changed_on": "2026-12-15",
       "detail": "Personal",
       "name": "Brock Purdy",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
-      "changed_on": "2026-12-15",
-      "detail": "Coach's Decision",
-      "name": "Kurtis Rourke",
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
@@ -1021,14 +997,6 @@
       "position": "Cornerback",
       "status": "Injured Reserve",
       "tier": 3
-     },
-     {
-      "changed_on": "2026-12-16",
-      "detail": "Ankle",
-      "name": "Ollie Gordon II",
-      "position": "Running Back",
-      "status": "Doubtful",
-      "tier": 3
      }
     ],
     "home": [
@@ -1077,11 +1045,11 @@
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "Miami Dolphins @ Green Bay Packers",
    "weather": {
-    "gust_mph": 12.8,
-    "precip_pct": 20,
+    "gust_mph": 20.1,
+    "precip_pct": 3,
     "roofed": false,
-    "temp_f": 38.2,
-    "wind_mph": 9.3,
+    "temp_f": 37.4,
+    "wind_mph": 9.8,
     "windy": false
    }
   },
@@ -1214,25 +1182,17 @@
       "position": "Cornerback",
       "status": "Injured Reserve",
       "tier": 3
-     },
-     {
-      "changed_on": "2026-12-07",
-      "detail": "Ankle",
-      "name": "Tyquan Thornton",
-      "position": "Wide Receiver",
-      "status": "Injured Reserve",
-      "tier": 3
      }
     ]
    },
    "kickoff": "2026-12-22T01:15:00Z",
    "matchup": "New England Patriots @ Kansas City Chiefs",
    "weather": {
-    "gust_mph": 45.9,
-    "precip_pct": 0,
+    "gust_mph": 46.5,
+    "precip_pct": 1,
     "roofed": false,
-    "temp_f": 54.2,
-    "wind_mph": 19.6,
+    "temp_f": 56.8,
+    "wind_mph": 20.9,
     "windy": true
    }
   },
@@ -1466,25 +1426,17 @@
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-03",
-      "detail": "Shoulder",
-      "name": "Kenny Gainwell",
-      "position": "Running Back",
-      "status": "Injured Reserve",
-      "tier": 3
      }
     ]
    },
    "kickoff": "2026-12-20T18:00:00Z",
    "matchup": "New Orleans Saints @ Tampa Bay Buccaneers",
    "weather": {
-    "gust_mph": 8.1,
-    "precip_pct": 1,
+    "gust_mph": 10.5,
+    "precip_pct": 0,
     "roofed": false,
-    "temp_f": 60.0,
-    "wind_mph": 7.1,
+    "temp_f": 58.2,
+    "wind_mph": 8.6,
     "windy": false
    }
   },
@@ -1542,6 +1494,14 @@
     ],
     "home": [
      {
+      "changed_on": "2026-12-16",
+      "detail": "Illness",
+      "name": "Jalen Milroe",
+      "position": "Quarterback",
+      "status": "Active",
+      "tier": 1
+     },
+     {
       "changed_on": "2026-12-15",
       "detail": "Coach's Decision",
       "name": "Nick Mullens",
@@ -1578,16 +1538,16 @@
    "kickoff": "2026-12-26T01:15:00Z",
    "matchup": "Los Angeles Rams @ Seattle Seahawks",
    "weather": {
-    "gust_mph": 22.4,
-    "precip_pct": 44,
+    "gust_mph": 2.2,
+    "precip_pct": 57,
     "roofed": false,
-    "temp_f": 40.0,
-    "wind_mph": 4.8,
+    "temp_f": 33.8,
+    "wind_mph": 2.2,
     "windy": false
    }
   }
  },
- "generated_at": "2026-12-16T02:13:59+00:00",
+ "generated_at": "2026-12-16T17:05:24+00:00",
  "horizon_days": 10,
  "wind_flag_mph": 15
 }
