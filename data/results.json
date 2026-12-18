@@ -1069,6 +1069,16 @@
   "recorded_at": "2026-11-16T15:36:48+00:00",
   "week": 10
  },
+ "790af233087803c297861901ffa271d7": {
+  "away_score": 31,
+  "away_team": "San Francisco 49ers",
+  "closing_consensus": 10.5,
+  "home_margin": -10,
+  "home_score": 21,
+  "home_team": "Los Angeles Chargers",
+  "recorded_at": "2026-12-18T12:33:30+00:00",
+  "week": 15
+ },
  "7c312fdf24fb35f58b0e07c2932cc997": {
   "away_score": 31,
   "away_team": "Chicago Bears",
