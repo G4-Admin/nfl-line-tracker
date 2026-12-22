@@ -1599,6 +1599,16 @@
   "recorded_at": "2026-09-28T18:35:21+00:00",
   "week": 3
  },
+ "b2759105c27a25289ea1938f290c50fd": {
+  "away_score": 23,
+  "away_team": "New England Patriots",
+  "closing_consensus": -10.5,
+  "home_margin": -3,
+  "home_score": 20,
+  "home_team": "Kansas City Chiefs",
+  "recorded_at": "2026-12-22T13:53:03+00:00",
+  "week": 15
+ },
  "b34897a0368d570291d44e176c0c2331": {
   "away_score": 27,
   "away_team": "Detroit Lions",
