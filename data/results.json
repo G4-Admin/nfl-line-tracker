@@ -1839,6 +1839,16 @@
   "recorded_at": "2026-10-05T19:46:13+00:00",
   "week": 4
  },
+ "ca8982dccb6c3ae01525800317287f02": {
+  "away_score": 41,
+  "away_team": "Cincinnati Bengals",
+  "closing_consensus": 9.5,
+  "home_margin": -18,
+  "home_score": 23,
+  "home_team": "Indianapolis Colts",
+  "recorded_at": "2026-12-27T13:03:23+00:00",
+  "week": 16
+ },
  "caca2d752fe1a1779029082e95332fcc": {
   "away_score": 25,
   "away_team": "Carolina Panthers",
@@ -1878,6 +1888,16 @@
   "home_team": "Tennessee Titans",
   "recorded_at": "2026-10-12T20:15:16+00:00",
   "week": 5
+ },
+ "cf5cefa5556bcd0156bd394171ef6c8e": {
+  "away_score": 17,
+  "away_team": "Washington Commanders",
+  "closing_consensus": -7.0,
+  "home_margin": -7,
+  "home_score": 10,
+  "home_team": "Minnesota Vikings",
+  "recorded_at": "2026-12-27T13:03:23+00:00",
+  "week": 16
  },
  "d1d408fdfd272046fb517fe992a1c5a0": {
   "away_score": 23,
