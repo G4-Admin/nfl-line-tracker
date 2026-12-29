@@ -1919,6 +1919,16 @@
   "recorded_at": "2026-12-27T13:03:23+00:00",
   "week": 16
  },
+ "ca92c191ebf7361ea56f9bbc09a5f51b": {
+  "away_score": 10,
+  "away_team": "New York Giants",
+  "closing_consensus": -7.0,
+  "home_margin": 7,
+  "home_score": 17,
+  "home_team": "Detroit Lions",
+  "recorded_at": "2026-12-29T14:55:01+00:00",
+  "week": 16
+ },
  "caca2d752fe1a1779029082e95332fcc": {
   "away_score": 25,
   "away_team": "Carolina Panthers",
