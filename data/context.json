@@ -4,14 +4,6 @@
    "injuries": {
     "away": [
      {
-      "changed_on": "2026-12-24",
-      "detail": "Coach's Decision",
-      "name": "Aidan O'Connell",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
       "changed_on": "2026-11-03",
       "detail": "",
       "name": "Fernando Mendoza",
@@ -20,12 +12,20 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-29",
+      "changed_on": "2026-12-30",
       "detail": "Biceps",
       "name": "Tyler Linderbaum",
       "position": "Center",
-      "status": "Out",
+      "status": "Injured Reserve",
       "tier": 2
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Knee",
+      "name": "Michael Mayer",
+      "position": "Tight End",
+      "status": "Injured Reserve",
+      "tier": 3
      }
     ],
     "home": [
@@ -64,22 +64,22 @@
      {
       "changed_on": "2026-12-24",
       "detail": "Knee",
-      "name": "Hjalte Froholdt",
-      "position": "Center",
-      "status": "Injured Reserve",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-24",
-      "detail": "Knee",
       "name": "Jayden Williams",
       "position": "Offensive Tackle",
       "status": "Injured Reserve",
       "tier": 2
+     },
+     {
+      "changed_on": "2026-12-29",
+      "detail": "Ankle",
+      "name": "Jon Gaines II",
+      "position": "Guard",
+      "status": "Out",
+      "tier": 2
      }
     ]
    },
-   "kickoff": "2027-01-03T21:05:00Z",
+   "kickoff": "2027-01-03T21:06:00Z",
    "matchup": "Las Vegas Raiders @ Arizona Cardinals",
    "weather": {
     "roofed": true
@@ -97,19 +97,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-29",
-      "detail": "Knee",
-      "name": "Blake Miller",
-      "position": "Offensive Tackle",
-      "status": "Doubtful",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-24",
-      "detail": "Ankle",
-      "name": "Cade Mays",
-      "position": "Center",
-      "status": "Injured Reserve",
+      "changed_on": "2026-12-30",
+      "detail": "Knee - MCL",
+      "name": "Chris Hubbard",
+      "position": "Guard",
+      "status": "Out",
       "tier": 2
      },
      {
@@ -147,11 +139,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-28",
+      "changed_on": "2026-12-30",
       "detail": "Knee - MCL",
       "name": "Kyle Monangai",
       "position": "Running Back",
-      "status": "Doubtful",
+      "status": "Out",
       "tier": 3
      },
      {
@@ -172,14 +164,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T21:25:00Z",
+   "kickoff": "2027-01-03T21:26:00Z",
    "matchup": "Detroit Lions @ Chicago Bears",
    "weather": {
-    "gust_mph": 18.1,
-    "precip_pct": 6,
+    "gust_mph": 27.7,
+    "precip_pct": 8,
     "roofed": false,
-    "temp_f": 41.1,
-    "wind_mph": 10.5,
+    "temp_f": 42.6,
+    "wind_mph": 12.9,
     "windy": false
    }
   },
@@ -230,14 +222,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-05T01:15:00Z",
+   "kickoff": "2027-01-05T01:16:00Z",
    "matchup": "Houston Texans @ Green Bay Packers",
    "weather": {
-    "gust_mph": 29.1,
-    "precip_pct": 41,
+    "gust_mph": 37.1,
+    "precip_pct": 35,
     "roofed": false,
-    "temp_f": 32.7,
-    "wind_mph": 16.1,
+    "temp_f": 36.5,
+    "wind_mph": 18.2,
     "windy": true
    }
   },
@@ -336,14 +328,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers",
    "weather": {
-    "gust_mph": 4.7,
+    "gust_mph": 5.6,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 70.2,
-    "wind_mph": 4.4,
+    "temp_f": 68.7,
+    "wind_mph": 5.4,
     "windy": false
    }
   },
@@ -365,14 +357,6 @@
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
-     },
-     {
-      "changed_on": "2026-12-29",
-      "detail": "Elbow",
-      "name": "Felix Anudike-Uzomah",
-      "position": "Defensive End",
-      "status": "Doubtful",
-      "tier": 3
      },
      {
       "changed_on": "2026-12-17",
@@ -407,10 +391,26 @@
       "position": "Offensive Tackle",
       "status": "Out",
       "tier": 2
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Ankle",
+      "name": "Rashawn Slater",
+      "position": "Offensive Tackle",
+      "status": "Injured Reserve",
+      "tier": 2
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Groin",
+      "name": "Deane Leonard",
+      "position": "Cornerback",
+      "status": "Injured Reserve",
+      "tier": 3
      }
     ]
    },
-   "kickoff": "2027-01-03T01:00:00Z",
+   "kickoff": "2027-01-03T01:01:00Z",
    "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
    "weather": {
     "roofed": true
@@ -503,14 +503,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "Seattle Seahawks @ Carolina Panthers",
    "weather": {
-    "gust_mph": 4.0,
+    "gust_mph": 5.4,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 57.9,
-    "wind_mph": 3.6,
+    "temp_f": 49.2,
+    "wind_mph": 4.9,
     "windy": false
    }
   },
@@ -518,20 +518,20 @@
    "injuries": {
     "away": [
      {
-      "changed_on": "2026-12-15",
-      "detail": "",
-      "name": "Jacoby Brissett",
-      "position": "Quarterback",
-      "status": "Active",
-      "tier": 1
-     },
-     {
       "changed_on": "2026-12-28",
       "detail": "Thumb",
       "name": "Lamar Jackson",
       "position": "Quarterback",
       "status": "Injured Reserve",
       "tier": 1
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Foot",
+      "name": "Mike Green",
+      "position": "Linebacker",
+      "status": "Injured Reserve",
+      "tier": 3
      }
     ],
     "home": [
@@ -553,14 +553,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-01T01:15:00Z",
+   "kickoff": "2027-01-01T01:16:00Z",
    "matchup": "Baltimore Ravens @ Cincinnati Bengals",
    "weather": {
-    "gust_mph": 11.9,
-    "precip_pct": 0,
+    "gust_mph": 4.0,
+    "precip_pct": 1,
     "roofed": false,
-    "temp_f": 34.5,
-    "wind_mph": 4.3,
+    "temp_f": 33.4,
+    "wind_mph": 2.0,
     "windy": false
    }
   },
@@ -628,14 +628,6 @@
      {
       "changed_on": "2026-12-29",
       "detail": "Knee",
-      "name": "Dylan Parham",
-      "position": "Guard",
-      "status": "Doubtful",
-      "tier": 2
-     },
-     {
-      "changed_on": "2026-12-29",
-      "detail": "Knee",
       "name": "Jordan Meredith",
       "position": "Center",
       "status": "Injured Reserve",
@@ -651,14 +643,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "Minnesota Vikings @ New York Jets",
    "weather": {
-    "gust_mph": 13.0,
-    "precip_pct": 9,
+    "gust_mph": 15.4,
+    "precip_pct": 4,
     "roofed": false,
-    "temp_f": 41.8,
-    "wind_mph": 9.3,
+    "temp_f": 40.6,
+    "wind_mph": 8.4,
     "windy": false
    }
   },
@@ -666,11 +658,11 @@
    "injuries": {
     "away": [
      {
-      "changed_on": "2026-12-29",
+      "changed_on": "2026-12-30",
       "detail": "Thumb",
       "name": "J.J. McCarthy",
       "position": "Quarterback",
-      "status": "Questionable",
+      "status": "Out",
       "tier": 1
      },
      {
@@ -741,7 +733,7 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "New York Giants @ Dallas Cowboys",
    "weather": {
     "roofed": true
@@ -765,6 +757,14 @@
       "position": "Quarterback",
       "status": "Active",
       "tier": 1
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Shoulder",
+      "name": "Deatrich Wise Jr.",
+      "position": "Defensive End",
+      "status": "Injured Reserve",
+      "tier": 3
      }
     ],
     "home": [
@@ -785,12 +785,12 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-23",
-      "detail": "Ankle",
-      "name": "Cole Van Lanen",
-      "position": "Offensive Tackle",
+      "changed_on": "2026-12-30",
+      "detail": "Biceps",
+      "name": "Dennis Gardeck",
+      "position": "Linebacker",
       "status": "Injured Reserve",
-      "tier": 2
+      "tier": 3
      },
      {
       "changed_on": "2026-12-24",
@@ -802,14 +802,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-02T21:30:00Z",
+   "kickoff": "2027-01-02T21:31:00Z",
    "matchup": "Washington Commanders @ Jacksonville Jaguars",
    "weather": {
-    "gust_mph": 4.7,
-    "precip_pct": 4,
+    "gust_mph": 7.8,
+    "precip_pct": 0,
     "roofed": false,
-    "temp_f": 67.1,
-    "wind_mph": 3.8,
+    "temp_f": 67.0,
+    "wind_mph": 6.5,
     "windy": false
    }
   },
@@ -883,6 +883,22 @@
       "tier": 2
      },
      {
+      "changed_on": "2026-12-30",
+      "detail": "Concussion",
+      "name": "Alontae Taylor",
+      "position": "Cornerback",
+      "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Undisclosed",
+      "name": "David Martin-Robinson",
+      "position": "Tight End",
+      "status": "Injured Reserve",
+      "tier": 3
+     },
+     {
       "changed_on": "2026-12-17",
       "detail": "Hamstring",
       "name": "James Williams Sr.",
@@ -900,14 +916,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "Pittsburgh Steelers @ Tennessee Titans",
    "weather": {
-    "gust_mph": 6.7,
+    "gust_mph": 8.3,
     "precip_pct": 5,
     "roofed": false,
-    "temp_f": 59.2,
-    "wind_mph": 3.0,
+    "temp_f": 58.7,
+    "wind_mph": 3.7,
     "windy": false
    }
   },
@@ -957,23 +973,23 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-29",
-      "detail": "Groin",
+      "changed_on": "2026-12-30",
+      "detail": "Abdomen",
       "name": "Malik Willis",
       "position": "Quarterback",
-      "status": "Out",
+      "status": "Injured Reserve",
       "tier": 1
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "Buffalo Bills @ Miami Dolphins",
    "weather": {
-    "gust_mph": 8.5,
-    "precip_pct": 3,
+    "gust_mph": 7.8,
+    "precip_pct": 1,
     "roofed": false,
-    "temp_f": 75.2,
-    "wind_mph": 10.5,
+    "temp_f": 73.9,
+    "wind_mph": 10.1,
     "windy": false
    }
   },
@@ -1045,10 +1061,18 @@
       "position": "Quarterback",
       "status": "Injured Reserve",
       "tier": 1
+     },
+     {
+      "changed_on": "2026-12-30",
+      "detail": "Hamstring",
+      "name": "Billy Bowman Jr.",
+      "position": "Cornerback",
+      "status": "Injured Reserve",
+      "tier": 3
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "New Orleans Saints @ Atlanta Falcons",
    "weather": {
     "roofed": true
@@ -1074,11 +1098,11 @@
       "tier": 1
      },
      {
-      "changed_on": "2026-12-29",
-      "detail": "Knee",
+      "changed_on": "2026-12-30",
+      "detail": "Knee - ACL",
       "name": "Jeremiah Trotter Jr.",
       "position": "Linebacker",
-      "status": "Doubtful",
+      "status": "Injured Reserve",
       "tier": 3
      }
     ],
@@ -1125,14 +1149,14 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T21:05:00Z",
+   "kickoff": "2027-01-03T21:26:00Z",
    "matchup": "Philadelphia Eagles @ San Francisco 49ers",
    "weather": {
-    "gust_mph": 30.9,
-    "precip_pct": 89,
+    "gust_mph": 17.4,
+    "precip_pct": 91,
     "roofed": false,
-    "temp_f": 50.9,
-    "wind_mph": 13.2,
+    "temp_f": 49.4,
+    "wind_mph": 10.1,
     "windy": false
    }
   },
@@ -1191,13 +1215,13 @@
      }
     ]
    },
-   "kickoff": "2027-01-03T18:00:00Z",
+   "kickoff": "2027-01-03T18:01:00Z",
    "matchup": "Indianapolis Colts @ Cleveland Browns",
    "weather": {
-    "gust_mph": 7.2,
+    "gust_mph": 8.1,
     "precip_pct": 0,
     "roofed": false,
-    "temp_f": 40.3,
+    "temp_f": 39.7,
     "wind_mph": 5.9,
     "windy": false
    }
@@ -1257,19 +1281,19 @@
      }
     ]
    },
-   "kickoff": "2027-01-04T01:20:00Z",
+   "kickoff": "2027-01-04T01:21:00Z",
    "matchup": "Denver Broncos @ New England Patriots",
    "weather": {
-    "gust_mph": 20.4,
-    "precip_pct": 7,
+    "gust_mph": 26.6,
+    "precip_pct": 2,
     "roofed": false,
-    "temp_f": 28.0,
-    "wind_mph": 7.2,
+    "temp_f": 27.4,
+    "wind_mph": 9.1,
     "windy": false
    }
   }
  },
- "generated_at": "2026-12-29T14:54:58+00:00",
+ "generated_at": "2026-12-30T14:09:10+00:00",
  "horizon_days": 10,
  "wind_flag_mph": 15
 }
