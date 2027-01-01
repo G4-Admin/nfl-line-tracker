@@ -1779,6 +1779,16 @@
   "recorded_at": "2026-11-16T15:36:48+00:00",
   "week": 10
  },
+ "be268ce293cf4fad1c0c867a3ca4c257": {
+  "away_score": 30,
+  "away_team": "Baltimore Ravens",
+  "closing_consensus": -11.0,
+  "home_margin": 7,
+  "home_score": 37,
+  "home_team": "Cincinnati Bengals",
+  "recorded_at": "2027-01-01T14:52:31+00:00",
+  "week": 17
+ },
  "be5dd120ca08b43d647b6caa8953500a": {
   "away_score": 28,
   "away_team": "Miami Dolphins",
